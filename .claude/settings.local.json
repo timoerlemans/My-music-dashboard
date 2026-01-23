@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cmd /c type \"c:\\\\dev\\\\music-through-the-years\\\\public\\\\data\\\\metadata.json\")",
+      "Bash(cmd /c type \"c:\\\\dev\\\\music-through-the-years\\\\src\\\\components\\\\tabs\\\\OverviewTab.jsx\")"
+    ]
+  }
+}

@@ -1,0 +1,10055 @@
+{
+  "version": 1,
+  "lastUpdated": "2026-01-22T15:06:28.624Z",
+  "artists": {
+    "501": {
+      "tags": [
+        "dubstep",
+        "electronic",
+        "finnish",
+        "wobble",
+        "dance"
+      ]
+    },
+    "2562": {
+      "tags": [
+        "dubstep",
+        "electronic",
+        "minimal",
+        "techno",
+        "dub"
+      ]
+    },
+    "modest mouse": {
+      "tags": [
+        "indie rock",
+        "indie",
+        "alternative",
+        "alternative rock",
+        "rock"
+      ]
+    },
+    "65daysofstatic": {
+      "tags": [
+        "post-rock",
+        "instrumental",
+        "experimental",
+        "math rock",
+        "electronic"
+      ]
+    },
+    "justice": {
+      "tags": [
+        "electronic",
+        "french",
+        "electro",
+        "dance",
+        "electronica"
+      ]
+    },
+    "franz ferdinand": {
+      "tags": [
+        "indie rock",
+        "indie",
+        "rock",
+        "alternative",
+        "britpop"
+      ]
+    },
+    "fort minor": {
+      "tags": [
+        "hip-hop",
+        "rap",
+        "alternative",
+        "hip hop",
+        "rock"
+      ]
+    },
+    "enter shikari": {
+      "tags": [
+        "post-hardcore",
+        "trancecore",
+        "nintendocore",
+        "hardcore",
+        "screamo"
+      ]
+    },
+    "yellowcard": {
+      "tags": [
+        "pop punk",
+        "punk rock",
+        "rock",
+        "punk",
+        "emo"
+      ]
+    },
+    "de huilende rappers": {
+      "tags": [
+        "all",
+        "hip-hop",
+        "nederhop",
+        "rap",
+        "piraatjes"
+      ]
+    },
+    "the all-american rejects": {
+      "tags": [
+        "rock",
+        "pop punk",
+        "alternative",
+        "punk",
+        "emo"
+      ]
+    },
+    "black sun empire": {
+      "tags": [
+        "drum and bass",
+        "neurofunk",
+        "darkstep",
+        "dnb",
+        "drum n bass"
+      ]
+    },
+    "blink-182": {
+      "tags": [
+        "punk rock",
+        "pop punk",
+        "punk",
+        "rock",
+        "alternative"
+      ]
+    },
+    "venetian snares": {
+      "tags": [
+        "breakcore",
+        "idm",
+        "electronic",
+        "experimental",
+        "electronica"
+      ]
+    },
+    "underworld": {
+      "tags": [
+        "electronic",
+        "techno",
+        "dance",
+        "trance",
+        "electronica"
+      ]
+    },
+    "coco bryce": {
+      "tags": [
+        "jungle",
+        "skweee",
+        "wonky",
+        "beats",
+        "glitch-hop"
+      ]
+    },
+    "dropkick murphys": {
+      "tags": [
+        "punk",
+        "punk rock",
+        "folk punk",
+        "irish",
+        "irish punk"
+      ]
+    },
+    "broken social scene": {
+      "tags": [
+        "indie rock",
+        "indie",
+        "post-rock",
+        "canadian",
+        "alternative"
+      ]
+    },
+    "weezer": {
+      "tags": [
+        "alternative rock",
+        "rock",
+        "alternative",
+        "indie",
+        "indie rock"
+      ]
+    },
+    "nosaj thing": {
+      "tags": [
+        "electronic",
+        "glitch-hop",
+        "glitch",
+        "ambient",
+        "hip hop"
+      ]
+    },
+    "slugabed": {
+      "tags": [
+        "wonky",
+        "dubstep",
+        "electronic",
+        "glitch",
+        "hip-hop"
+      ]
+    },
+    "paramore": {
+      "tags": [
+        "rock",
+        "pop punk",
+        "alternative",
+        "female vocalists",
+        "emo"
+      ]
+    },
+    "hovatron": {
+      "tags": [
+        "hip-hop",
+        "electronic",
+        "glitch",
+        "beats",
+        "experimental"
+      ]
+    },
+    "kid koala": {
+      "tags": [
+        "turntablism",
+        "ninja tune",
+        "hip-hop",
+        "trip-hop",
+        "electronic"
+      ]
+    },
+    "the baseballs": {
+      "tags": [
+        "rockabilly",
+        "rock 'n' roll",
+        "german",
+        "cover",
+        "rock"
+      ]
+    },
+    "krazy baldhead": {
+      "tags": [
+        "french",
+        "electronic",
+        "electro",
+        "ed banger",
+        "breaks"
+      ]
+    },
+    "rise against": {
+      "tags": [
+        "punk rock",
+        "melodic hardcore",
+        "punk",
+        "hardcore",
+        "rock"
+      ]
+    },
+    "skream": {
+      "tags": [
+        "dubstep",
+        "electronic",
+        "grime",
+        "dub",
+        "bass"
+      ]
+    },
+    "metallica": {
+      "tags": [
+        "thrash metal",
+        "heavy metal",
+        "metal",
+        "hard rock",
+        "rock"
+      ]
+    },
+    "jade": {
+      "tags": [
+        "drum and bass",
+        "neurofunk",
+        "rnb",
+        "female vocalists",
+        "death metal"
+      ]
+    },
+    "the cinematics": {
+      "tags": [
+        "indie rock",
+        "indie",
+        "british",
+        "alternative",
+        "rock"
+      ]
+    },
+    "lcd soundsystem": {
+      "tags": [
+        "electronic",
+        "indie",
+        "dance",
+        "alternative",
+        "electronica"
+      ]
+    },
+    "benjie": {
+      "tags": [
+        "reggae",
+        "dancehall",
+        "drum and bass",
+        "german",
+        "german reggae"
+      ]
+    },
+    "editors": {
+      "tags": [
+        "indie rock",
+        "indie",
+        "british",
+        "alternative",
+        "rock"
+      ]
+    },
+    "kromestar": {
+      "tags": [
+        "dubstep",
+        "grime",
+        "dub",
+        "bass",
+        "electronic"
+      ]
+    },
+    "plain white t's": {
+      "tags": [
+        "indie",
+        "pop punk",
+        "rock",
+        "alternative",
+        "emo"
+      ]
+    },
+    "mstrkrft": {
+      "tags": [
+        "electronic",
+        "electro",
+        "dance",
+        "canadian",
+        "electronica"
+      ]
+    },
+    "the decemberists": {
+      "tags": [
+        "indie",
+        "folk",
+        "indie rock",
+        "alternative",
+        "indie pop"
+      ]
+    },
+    "gifts from enola": {
+      "tags": [
+        "post-rock",
+        "instrumental",
+        "experimental",
+        "ambient",
+        "post rock"
+      ]
+    },
+    "sum 41": {
+      "tags": [
+        "punk rock",
+        "pop punk",
+        "punk",
+        "rock",
+        "alternative"
+      ]
+    },
+    "opgezwolle": {
+      "tags": [
+        "nederhop",
+        "hip-hop",
+        "dutch",
+        "rap",
+        "hiphop"
+      ]
+    },
+    "we are scientists": {
+      "tags": [
+        "indie",
+        "indie rock",
+        "alternative",
+        "rock",
+        "alternative rock"
+      ]
+    },
+    "flies are spies from hell": {
+      "tags": [
+        "post-rock",
+        "instrumental",
+        "progressive rock",
+        "british",
+        "instrumental post-rock"
+      ]
+    },
+    "god is an astronaut": {
+      "tags": [
+        "post-rock",
+        "instrumental",
+        "ambient",
+        "experimental",
+        "post rock"
+      ]
+    },
+    "starkey": {
+      "tags": [
+        "dubstep",
+        "grime",
+        "idm",
+        "electronic",
+        "glitch"
+      ]
+    },
+    "current value": {
+      "tags": [
+        "neurofunk",
+        "jump up",
+        "drum and bass",
+        "darkstep",
+        "techstep"
+      ]
+    },
+    "chromeo": {
+      "tags": [
+        "electronic",
+        "funk",
+        "dance",
+        "electro",
+        "electronica"
+      ]
+    },
+    "dragonforce": {
+      "tags": [
+        "power metal",
+        "speed metal",
+        "metal",
+        "extreme power metal",
+        "heavy metal"
+      ]
+    },
+    "down jones": {
+      "tags": [
+        "need to rate",
+        "2 stars",
+        "fidgit"
+      ]
+    },
+    "kplecraft": {
+      "tags": [
+        "chiptune",
+        "8-bit",
+        "electronic",
+        "8bit",
+        "electronica"
+      ]
+    },
+    "gijs gieskes": {
+      "tags": [
+        "chiptune",
+        "8-bit",
+        "experimental",
+        "8bit",
+        "noise"
+      ]
+    },
+    "buck 65": {
+      "tags": [
+        "hip-hop",
+        "canadian",
+        "rap",
+        "indie",
+        "hip hop"
+      ]
+    },
+    "fall out boy": {
+      "tags": [
+        "pop punk",
+        "rock",
+        "alternative",
+        "emo",
+        "punk"
+      ]
+    },
+    "jack's mannequin": {
+      "tags": [
+        "piano rock",
+        "alternative",
+        "indie",
+        "rock",
+        "emo"
+      ]
+    },
+    "if these trees could talk": {
+      "tags": [
+        "post-rock",
+        "instrumental",
+        "atmospheric",
+        "math rock",
+        "post rock"
+      ]
+    },
+    "the wombats": {
+      "tags": [
+        "indie",
+        "indie rock",
+        "british",
+        "britpop",
+        "rock"
+      ]
+    },
+    "the white stripes": {
+      "tags": [
+        "rock",
+        "alternative rock",
+        "alternative",
+        "indie",
+        "indie rock"
+      ]
+    },
+    "kizer": {
+      "tags": [
+        "dubstep",
+        "usa",
+        "rare-kei"
+      ]
+    },
+    "addictive": {
+      "tags": [
+        "thrash metal",
+        "speed metal",
+        "bassline",
+        "australia",
+        "old school thrash metal"
+      ]
+    },
+    "jsl": {
+      "tags": [
+        "dubstep",
+        "bass",
+        "ruf",
+        "electronic",
+        "usa"
+      ]
+    },
+    "excision & liquid stranger": {
+      "tags": [
+        "dubstep",
+        "electronic",
+        "post-apocalyptic",
+        "all",
+        "bass"
+      ]
+    },
+    "freq nasty vs bassnectar [dub]": {
+      "tags": []
+    },
+    "basement jaxx": {
+      "tags": [
+        "electronic",
+        "house",
+        "dance",
+        "electronica",
+        "pop"
+      ]
+    },
+    "tomáš dvořák": {
+      "tags": [
+        "ambient",
+        "electronic",
+        "experimental",
+        "soundtrack",
+        "czech"
+      ]
+    },
+    "floops": {
+      "tags": [
+        "dubstep",
+        "grime"
+      ]
+    },
+    "blood red shoes": {
+      "tags": [
+        "indie rock",
+        "garage rock",
+        "indie",
+        "british",
+        "female vocalists"
+      ]
+    },
+    "buddy leezle": {
+      "tags": [
+        "hip-hop",
+        "usa",
+        "america",
+        "american",
+        "united states"
+      ]
+    },
+    "sickboy": {
+      "tags": [
+        "breakcore",
+        "mashup",
+        "experimental",
+        "idm",
+        "electronic"
+      ]
+    },
+    "sunrise avenue": {
+      "tags": [
+        "rock",
+        "pop rock",
+        "finnish",
+        "alternative rock",
+        "alternative"
+      ]
+    },
+    "rascal & klone": {
+      "tags": [
+        "drum and bass",
+        "electronic",
+        "jungle",
+        "electronica",
+        "techstep"
+      ]
+    },
+    "amber pacific": {
+      "tags": [
+        "pop punk",
+        "punk rock",
+        "emo",
+        "punk",
+        "rock"
+      ]
+    },
+    "infiltrata & define": {
+      "tags": [
+        "darkstep",
+        "american",
+        "drum and bass",
+        "techstep"
+      ]
+    },
+    "arctic monkeys": {
+      "tags": [
+        "indie rock",
+        "indie",
+        "british",
+        "alternative",
+        "rock"
+      ]
+    },
+    "interpol": {
+      "tags": [
+        "post-punk",
+        "indie rock",
+        "indie",
+        "alternative",
+        "rock"
+      ]
+    },
+    "emalkay": {
+      "tags": [
+        "dubstep",
+        "grime",
+        "electronic",
+        "dub",
+        "uk"
+      ]
+    },
+    "and so i watch you from afar": {
+      "tags": [
+        "post-rock",
+        "math rock",
+        "instrumental",
+        "experimental",
+        "post rock"
+      ]
+    },
+    "freeland": {
+      "tags": [
+        "breakbeat",
+        "electronic",
+        "electro",
+        "breaks",
+        "electronica"
+      ]
+    },
+    "cringer": {
+      "tags": [
+        "punk",
+        "punk rock",
+        "dubstep",
+        "pop punk",
+        "hawaii"
+      ]
+    },
+    "explosions in the sky": {
+      "tags": [
+        "post-rock",
+        "instrumental",
+        "ambient",
+        "experimental",
+        "post rock"
+      ]
+    },
+    "starkey ft. non & haftcast": {
+      "tags": []
+    },
+    "dance4life": {
+      "tags": [
+        "drum and bass",
+        "techstep",
+        "electronic",
+        "dutch",
+        "neurofunk"
+      ]
+    },
+    "demo": {
+      "tags": [
+        "drum and bass",
+        "darkstep",
+        "neurofunk",
+        "electronic",
+        "russian"
+      ]
+    },
+    "suspicious stench": {
+      "tags": [
+        "dubstep",
+        "experimental",
+        "bass",
+        "electronic",
+        "all"
+      ]
+    },
+    "skynet": {
+      "tags": [
+        "drum and bass",
+        "neurofunk",
+        "dubstep",
+        "dnb",
+        "drum n bass"
+      ]
+    },
+    "joy division": {
+      "tags": [
+        "post-punk",
+        "new wave",
+        "alternative",
+        "indie",
+        "british"
+      ]
+    },
+    "[unknown]": {
+      "tags": []
+    },
+    "something corporate": {
+      "tags": [
+        "piano rock",
+        "emo",
+        "alternative",
+        "rock",
+        "indie"
+      ]
+    },
+    "the last shadow puppets": {
+      "tags": [
+        "indie",
+        "british",
+        "indie rock",
+        "alternative",
+        "rock"
+      ]
+    },
+    "optiv": {
+      "tags": [
+        "drum and bass",
+        "neurofunk",
+        "techstep",
+        "dnb",
+        "drum n bass"
+      ]
+    },
+    "this will destroy you": {
+      "tags": [
+        "post-rock",
+        "instrumental",
+        "ambient",
+        "experimental",
+        "post rock"
+      ]
+    },
+    "n.phect": {
+      "tags": [
+        "drum and bass",
+        "neurofunk",
+        "german",
+        "all",
+        "dnb"
+      ]
+    },
+    "bass clef": {
+      "tags": [
+        "dubstep",
+        "electronic",
+        "experimental",
+        "ambient",
+        "uk"
+      ]
+    },
+    "bring me the horizon": {
+      "tags": [
+        "deathcore",
+        "metalcore",
+        "screamo",
+        "hardcore",
+        "metal"
+      ]
+    },
+    "the invaderz": {
+      "tags": [
+        "liquid funk",
+        "drum and bass",
+        "atmospheric drum and bass",
+        "dnb",
+        "drum n bass"
+      ]
+    },
+    "fugees": {
+      "tags": [
+        "hip-hop",
+        "rap",
+        "soul",
+        "rnb",
+        "hip hop"
+      ]
+    },
+    "siyoung": {
+      "tags": []
+    },
+    "green day": {
+      "tags": [
+        "punk rock",
+        "rock",
+        "punk",
+        "pop punk",
+        "alternative"
+      ]
+    },
+    "computer club": {
+      "tags": [
+        "drum and bass",
+        "alternative",
+        "electro",
+        "house",
+        "american"
+      ]
+    },
+    "rawthang": {
+      "tags": [
+        "drum and bass",
+        "neurofunk",
+        "darkstep",
+        "drum n bass",
+        "dnb"
+      ]
+    },
+    "kubus & sticks": {
+      "tags": [
+        "nederhop",
+        "hip-hop",
+        "hip hop",
+        "rap",
+        "dutch"
+      ]
+    },
+    "spor": {
+      "tags": [
+        "drum and bass",
+        "neurofunk",
+        "darkstep",
+        "dnb",
+        "drum n bass"
+      ]
+    },
+    "dumbsteppaz": {
+      "tags": [
+        "dubstep",
+        "massive dubstep",
+        "all",
+        "experimental",
+        "reggae dubstep"
+      ]
+    },
+    "services": {
+      "tags": [
+        "electronic",
+        "new rave",
+        "indietronica",
+        "experimental",
+        "electronica"
+      ]
+    },
+    "stagga": {
+      "tags": [
+        "dubstep",
+        "grime",
+        "electronic",
+        "bass",
+        "need to rate"
+      ]
+    },
+    "russian circles": {
+      "tags": [
+        "post-rock",
+        "post-metal",
+        "instrumental",
+        "experimental",
+        "math rock"
+      ]
+    },
+    "dance 4 life": {
+      "tags": [
+        "drum and bass",
+        "neurofunk",
+        "darkstep",
+        "dnb",
+        "trancestep"
+      ]
+    },
+    "them crooked vultures": {
+      "tags": [
+        "hard rock",
+        "stoner rock",
+        "rock",
+        "alternative rock",
+        "supergroup"
+      ]
+    },
+    "concord dawn and black sun emp": {
+      "tags": [
+        "electronic",
+        "drum and bass",
+        "neurofunk"
+      ]
+    },
+    "busy p": {
+      "tags": [
+        "electro",
+        "electronic",
+        "french",
+        "ed banger",
+        "electronica"
+      ]
+    },
+    "the body snatchers feat. goldmouf": {
+      "tags": [
+        "dubstep"
+      ]
+    },
+    "scuba": {
+      "tags": [
+        "dubstep",
+        "electronic",
+        "minimal",
+        "dub",
+        "chillout"
+      ]
+    },
+    "dizzee rascal & armand van helden": {
+      "tags": [
+        "liczy sie pierdolniece",
+        "dance",
+        "after w hadesie",
+        "pierdolniecie",
+        "to nie muzyka - to elektro"
+      ]
+    },
+    "help! the captain threw up": {
+      "tags": [
+        "post-rock",
+        "indie",
+        "indie rock",
+        "instrumental",
+        "post rock"
+      ]
+    },
+    "huoratron": {
+      "tags": [
+        "electronic",
+        "8-bit",
+        "electro",
+        "finnish",
+        "chiptune"
+      ]
+    },
+    "juliette and the licks": {
+      "tags": [
+        "rock",
+        "female vocalists",
+        "alternative rock",
+        "alternative",
+        "punk rock"
+      ]
+    },
+    "benga": {
+      "tags": [
+        "dubstep",
+        "electronic",
+        "grime",
+        "dub",
+        "bass"
+      ]
+    },
+    "mogwai": {
+      "tags": [
+        "post-rock",
+        "instrumental",
+        "indie",
+        "alternative",
+        "post rock"
+      ]
+    },
+    "stephy": {
+      "tags": [
+        "hardstyle",
+        "eurobeat",
+        "techno",
+        "all",
+        "nu-style"
+      ]
+    },
+    "cotti": {
+      "tags": [
+        "dubstep",
+        "grime",
+        "electronic",
+        "bass",
+        "electronica"
+      ]
+    },
+    "dlx": {
+      "tags": [
+        "dubstep",
+        "breakbeat",
+        "american",
+        "electronic",
+        "all"
+      ]
+    },
+    "dj nightrunner": {
+      "tags": []
+    },
+    "dieselboy, evol intent & ewun": {
+      "tags": [
+        "drum and bass",
+        "dnb"
+      ]
+    },
+    "huda hudia": {
+      "tags": [
+        "breakbeat",
+        "breaks",
+        "miami bass",
+        "florida breaks",
+        "electro"
+      ]
+    },
+    "dev79": {
+      "tags": [
+        "dubstep",
+        "grime",
+        "idm",
+        "downtempo",
+        "darkstep"
+      ]
+    },
+    "nic chagall": {
+      "tags": [
+        "trance",
+        "progressive trance",
+        "melodic trance",
+        "vocal trance",
+        "electronic"
+      ]
+    },
+    "laidback luke & lee mortimer": {
+      "tags": [
+        "fidget house",
+        "house",
+        "blau",
+        "moombahton",
+        "all"
+      ]
+    },
+    "collapse under the empire": {
+      "tags": [
+        "post-rock",
+        "instrumental",
+        "electronic",
+        "german",
+        "post rock"
+      ]
+    },
+    "polysics": {
+      "tags": [
+        "electronic",
+        "new wave",
+        "japanese",
+        "j-rock",
+        "rock"
+      ]
+    },
+    "caspa": {
+      "tags": [
+        "dubstep",
+        "electronic",
+        "grime",
+        "bass",
+        "dub"
+      ]
+    },
+    "droon": {
+      "tags": [
+        "breakcore",
+        "mashup",
+        "experimental",
+        "idm",
+        "belgium"
+      ]
+    },
+    "crookers": {
+      "tags": [
+        "electro",
+        "electronic",
+        "fidget house",
+        "dirty electro",
+        "italian"
+      ]
+    },
+    "smooth": {
+      "tags": [
+        "drum and bass",
+        "trip-hop",
+        "electronic",
+        "french",
+        "soul"
+      ]
+    },
+    "distance": {
+      "tags": [
+        "dubstep",
+        "electronic",
+        "grime",
+        "dub",
+        "bass"
+      ]
+    },
+    "caspian": {
+      "tags": [
+        "post-rock",
+        "instrumental",
+        "experimental",
+        "post rock",
+        "indie"
+      ]
+    },
+    "sigma": {
+      "tags": [
+        "drum and bass",
+        "liquid funk",
+        "dnb",
+        "electronic",
+        "drum n bass"
+      ]
+    },
+    "noah d": {
+      "tags": [
+        "dubstep",
+        "drum and bass",
+        "electronic",
+        "bass",
+        "drum & bass"
+      ]
+    },
+    "dc breaks": {
+      "tags": [
+        "drum and bass",
+        "liquid funk",
+        "dnb",
+        "atmospheric drum and bass",
+        "soulful"
+      ]
+    },
+    "darkstar": {
+      "tags": [
+        "dubstep",
+        "electronic",
+        "ambient",
+        "experimental",
+        "hyperdub"
+      ]
+    },
+    "nero": {
+      "tags": [
+        "dubstep",
+        "drum and bass",
+        "electronic",
+        "dnb",
+        "drum n bass"
+      ]
+    },
+    "eye-d": {
+      "tags": [
+        "drum and bass",
+        "darkstep",
+        "hardcore",
+        "techstep",
+        "breakcore"
+      ]
+    },
+    "method of defiance": {
+      "tags": [
+        "breakcore",
+        "drum and bass",
+        "experimental",
+        "jazz",
+        "free jazz"
+      ]
+    },
+    "snow patrol": {
+      "tags": [
+        "indie",
+        "alternative",
+        "rock",
+        "indie rock",
+        "britpop"
+      ]
+    },
+    "maybeshewill": {
+      "tags": [
+        "post-rock",
+        "instrumental",
+        "experimental",
+        "math rock",
+        "electronic"
+      ]
+    },
+    "the streets": {
+      "tags": [
+        "hip-hop",
+        "british",
+        "rap",
+        "indie",
+        "hip hop"
+      ]
+    },
+    "spktrm": {
+      "tags": [
+        "darkstep",
+        "drum and bass",
+        "techstep",
+        "dnb",
+        "darkside"
+      ]
+    },
+    "the crystal method": {
+      "tags": [
+        "electronic",
+        "big beat",
+        "breakbeat",
+        "techno",
+        "electronica"
+      ]
+    },
+    "the kills": {
+      "tags": [
+        "garage rock",
+        "indie rock",
+        "indie",
+        "alternative",
+        "rock"
+      ]
+    },
+    "the pigeon detectives": {
+      "tags": [
+        "indie rock",
+        "indie",
+        "british",
+        "britpop",
+        "alternative"
+      ]
+    },
+    "brazilian girls": {
+      "tags": [
+        "electronic",
+        "trip-hop",
+        "female vocalists",
+        "downtempo",
+        "electronica"
+      ]
+    },
+    "acid jacks": {
+      "tags": [
+        "electronica",
+        "new rave",
+        "electro",
+        "house",
+        "acid jacks"
+      ]
+    },
+    "caspa & rusko": {
+      "tags": [
+        "dubstep",
+        "electronic",
+        "dub",
+        "bass",
+        "uk"
+      ]
+    },
+    "sinthetix": {
+      "tags": [
+        "neurofunk",
+        "drum and bass",
+        "techstep",
+        "cyberpunk",
+        "pioneers"
+      ]
+    },
+    "metric": {
+      "tags": [
+        "indie",
+        "indie rock",
+        "female vocalists",
+        "canadian",
+        "alternative"
+      ]
+    },
+    "bong-ra": {
+      "tags": [
+        "breakcore",
+        "raggacore",
+        "jungle",
+        "idm",
+        "electronic"
+      ]
+    },
+    "all saints": {
+      "tags": [
+        "pop",
+        "female vocalists",
+        "british",
+        "britpop",
+        "girl groups"
+      ]
+    },
+    "shockone": {
+      "tags": [
+        "drum and bass",
+        "neurofunk",
+        "brostep",
+        "moombahcore",
+        "dubstep"
+      ]
+    },
+    "usher": {
+      "tags": [
+        "rnb",
+        "hip-hop",
+        "pop",
+        "soul",
+        "rap"
+      ]
+    },
+    "booty luv": {
+      "tags": [
+        "dance",
+        "house",
+        "electronic",
+        "female vocalists",
+        "pop"
+      ]
+    },
+    "depeche mode": {
+      "tags": [
+        "electronic",
+        "new wave",
+        "synthpop",
+        "synth pop",
+        "british"
+      ]
+    },
+    "simo and drunken monkey": {
+      "tags": []
+    },
+    "delta heavy": {
+      "tags": [
+        "drum and bass",
+        "dubstep",
+        "electronic",
+        "neurofunk",
+        "british"
+      ]
+    },
+    "forensics": {
+      "tags": [
+        "dubstep",
+        "electronic",
+        "bass",
+        "hardcore",
+        "dub"
+      ]
+    },
+    "dash berlin": {
+      "tags": [
+        "trance",
+        "vocal trance",
+        "progressive trance",
+        "electronic",
+        "uplifting trance"
+      ]
+    },
+    "skc": {
+      "tags": [
+        "drum and bass",
+        "liquid funk",
+        "jungle",
+        "dnb",
+        "drum n bass"
+      ]
+    },
+    "jesse mccartney": {
+      "tags": [
+        "pop",
+        "male vocalists",
+        "pop rock",
+        "jesse mccartney",
+        "american"
+      ]
+    },
+    "appleblim": {
+      "tags": [
+        "dubstep",
+        "dub",
+        "electronic",
+        "skull disco",
+        "uk underground"
+      ]
+    },
+    "funtcase and south bound hangers": {
+      "tags": [
+        "filthstep",
+        "brostep"
+      ]
+    },
+    "coki": {
+      "tags": [
+        "dubstep",
+        "grime",
+        "bass",
+        "dub",
+        "uk"
+      ]
+    },
+    "fabio xb & andrea mazza": {
+      "tags": [
+        "trance",
+        "vocal trance",
+        "electronic",
+        "progressive trance",
+        "uplifting trance"
+      ]
+    },
+    "matty g": {
+      "tags": [
+        "dubstep",
+        "electronic",
+        "dub",
+        "reggae",
+        "darkside"
+      ]
+    },
+    "the fix": {
+      "tags": [
+        "hardcore punk",
+        "hardcore",
+        "drum and bass",
+        "punk",
+        "techstep"
+      ]
+    },
+    "camo & krooked vs. body & soul": {
+      "tags": []
+    },
+    "g31": {
+      "tags": [
+        "dubstep",
+        "grime"
+      ]
+    },
+    "fear fm presents": {
+      "tags": [
+        "best top100",
+        "hardcore"
+      ]
+    },
+    "mr hudson": {
+      "tags": [
+        "electronic",
+        "indie",
+        "british",
+        "alternative",
+        "hip-hop"
+      ]
+    },
+    "icbm": {
+      "tags": [
+        "drum and bass",
+        "neurofunk",
+        "jungle",
+        "electronic",
+        "dnb"
+      ]
+    },
+    "dj mehdi": {
+      "tags": [
+        "electronic",
+        "electro",
+        "french",
+        "ed banger",
+        "hip-hop"
+      ]
+    },
+    "dieselboy": {
+      "tags": [
+        "drum and bass",
+        "electronic",
+        "dnb",
+        "jungle",
+        "drum n bass"
+      ]
+    },
+    "camo & krooked": {
+      "tags": [
+        "drum and bass",
+        "liquid funk",
+        "electronic",
+        "neurofunk",
+        "dnb"
+      ]
+    },
+    "coalition of the killing": {
+      "tags": [
+        "dubstep",
+        "all"
+      ]
+    },
+    "dsl": {
+      "tags": [
+        "electro",
+        "electronic",
+        "ed banger",
+        "hip-hop",
+        "french"
+      ]
+    },
+    "kemal & rob data": {
+      "tags": [
+        "drum and bass",
+        "techstep",
+        "electronic",
+        "british",
+        "dnb"
+      ]
+    },
+    "de ridders van de droge cracker": {
+      "tags": [
+        "hip-hop",
+        "rap",
+        "negermuziek",
+        "nederhop",
+        "brute animal sex"
+      ]
+    },
+    "corrupt souls & hyx": {
+      "tags": [
+        "drum and bass",
+        "neurofunk",
+        "darkstep",
+        "american"
+      ]
+    },
+    "the new devices": {
+      "tags": [
+        "post-punk",
+        "punk",
+        "uk",
+        "dubstep",
+        "art-punk"
+      ]
+    },
+    "typecell": {
+      "tags": [
+        "drum and bass",
+        "techstep",
+        "german",
+        "dnb",
+        "drum n bass"
+      ]
+    },
+    "trei": {
+      "tags": [
+        "drum and bass",
+        "liquid funk",
+        "neurofunk",
+        "dnb",
+        "drum n bass"
+      ]
+    },
+    "south boy": {
+      "tags": []
+    },
+    "subhuman": {
+      "tags": [
+        "death metal",
+        "thrash metal",
+        "drum and bass",
+        "italian",
+        "neurofunk"
+      ]
+    },
+    "parisyte": {
+      "tags": [
+        "house",
+        "electronic",
+        "electro",
+        "electro house",
+        "fidget house"
+      ]
+    },
+    "south3rn": {
+      "tags": [
+        "dubstep",
+        "basssss"
+      ]
+    },
+    "claudia cazacu": {
+      "tags": [
+        "trance",
+        "uplifting trance",
+        "progressive trance",
+        "electronica",
+        "electronic"
+      ]
+    },
+    "mystification": {
+      "tags": [
+        "drum and bass",
+        "darkstep",
+        "psychobilly",
+        "technoid",
+        "darkside"
+      ]
+    },
+    "mr. flash": {
+      "tags": [
+        "electronic",
+        "french",
+        "electro",
+        "ed banger",
+        "electronica"
+      ]
+    },
+    "dz": {
+      "tags": [
+        "dubstep",
+        "electronic",
+        "bass",
+        "grime",
+        "dub"
+      ]
+    },
+    "para one": {
+      "tags": [
+        "electronic",
+        "electro",
+        "french",
+        "ed banger",
+        "institubes"
+      ]
+    },
+    "high speed dub": {
+      "tags": [
+        "dubstep",
+        "dub",
+        "all",
+        "bass",
+        "electro dub"
+      ]
+    },
+    "feadz": {
+      "tags": [
+        "electronic",
+        "electro",
+        "french",
+        "ed banger",
+        "bpitch control"
+      ]
+    },
+    "macabre unit": {
+      "tags": [
+        "dubstep",
+        "grime",
+        "all",
+        "dub",
+        "hip-hop"
+      ]
+    },
+    "limewax": {
+      "tags": [
+        "drum and bass",
+        "darkstep",
+        "darkside",
+        "dnb",
+        "drum n bass"
+      ]
+    },
+    "breakage": {
+      "tags": [
+        "dubstep",
+        "drum and bass",
+        "jungle",
+        "drumfunk",
+        "dnb"
+      ]
+    },
+    "f": {
+      "tags": [
+        "dubstep",
+        "electronic",
+        "dub",
+        "bass",
+        "techno"
+      ]
+    },
+    "liquid stranger": {
+      "tags": [
+        "dubstep",
+        "dub",
+        "ambient",
+        "psychill",
+        "psydub"
+      ]
+    },
+    "funtcase": {
+      "tags": [
+        "dubstep",
+        "filthstep",
+        "electronic",
+        "dirty",
+        "dub"
+      ]
+    },
+    "deadmau5": {
+      "tags": [
+        "progressive house",
+        "house",
+        "electronic",
+        "electro house",
+        "electro"
+      ]
+    },
+    "nu:tone": {
+      "tags": [
+        "drum and bass",
+        "liquid funk",
+        "hospital records",
+        "dnb",
+        "drum n bass"
+      ]
+    },
+    "sub focus feat. culture shock": {
+      "tags": [
+        "drum and bass",
+        "dubstep",
+        "electronic"
+      ]
+    },
+    "the juan maclean": {
+      "tags": [
+        "electronic",
+        "dance",
+        "electro",
+        "electronica",
+        "dfa"
+      ]
+    },
+    "jack beats": {
+      "tags": [
+        "fidget house",
+        "dubstep",
+        "house",
+        "electro",
+        "electronic"
+      ]
+    },
+    "noisia": {
+      "tags": [
+        "neurofunk",
+        "drum and bass",
+        "techstep",
+        "mix",
+        "dnb"
+      ]
+    },
+    "sub focus": {
+      "tags": [
+        "drum and bass",
+        "electronic",
+        "breakbeat",
+        "dnb",
+        "drum n bass"
+      ]
+    },
+    "redlight": {
+      "tags": [
+        "electronic",
+        "dubstep",
+        "breakbeat",
+        "jungle",
+        "grime"
+      ]
+    },
+    "doctor p": {
+      "tags": [
+        "dubstep",
+        "electronic",
+        "drum and bass",
+        "breakbeat",
+        "basssss"
+      ]
+    },
+    "calvn harris": {
+      "tags": []
+    },
+    "james blake": {
+      "tags": [
+        "dubstep",
+        "electronic",
+        "experimental",
+        "soul",
+        "downtempo"
+      ]
+    },
+    "klaxons": {
+      "tags": [
+        "new rave",
+        "indie",
+        "electronic",
+        "british",
+        "indie rock"
+      ]
+    },
+    "rudi zygadlo": {
+      "tags": [
+        "dubstep",
+        "glitch",
+        "experimental",
+        "electronic",
+        "wonky"
+      ]
+    },
+    "d.i.m.": {
+      "tags": [
+        "electro",
+        "electronic",
+        "german",
+        "techno",
+        "electro house"
+      ]
+    },
+    "guido": {
+      "tags": [
+        "dubstep",
+        "wonky",
+        "electronic",
+        "grime",
+        "jazz"
+      ]
+    },
+    "sharam feat. kid cudi": {
+      "tags": [
+        "house",
+        "funk",
+        "dance"
+      ]
+    },
+    "digital mystikz": {
+      "tags": [
+        "dubstep",
+        "grime",
+        "electronic",
+        "dub",
+        "bass"
+      ]
+    },
+    "muse": {
+      "tags": [
+        "alternative rock",
+        "rock",
+        "progressive rock",
+        "alternative",
+        "indie"
+      ]
+    },
+    "does it offend you, yeah?": {
+      "tags": [
+        "electronic",
+        "new rave",
+        "british",
+        "electro",
+        "dance"
+      ]
+    },
+    "crash test dummies": {
+      "tags": [
+        "rock",
+        "alternative rock",
+        "alternative",
+        "canadian",
+        "folk rock"
+      ]
+    },
+    "armin van buuren": {
+      "tags": [
+        "trance",
+        "progressive trance",
+        "electronic",
+        "vocal trance",
+        "dance"
+      ]
+    },
+    "rob sparx": {
+      "tags": [
+        "dubstep",
+        "electronic",
+        "dub",
+        "drum and bass",
+        "basssss"
+      ]
+    },
+    "demo & cease": {
+      "tags": [
+        "drum and bass",
+        "all",
+        "techstep",
+        "dnb",
+        "american"
+      ]
+    },
+    "toasty": {
+      "tags": [
+        "dubstep",
+        "breakstep",
+        "grime",
+        "electronic",
+        "bass"
+      ]
+    },
+    "bar 9": {
+      "tags": [
+        "dubstep",
+        "electronic",
+        "bass",
+        "dub",
+        "british"
+      ]
+    },
+    "elemental": {
+      "tags": [
+        "dubstep",
+        "hip-hop",
+        "croatian",
+        "rap",
+        "balkan hip-hop"
+      ]
+    },
+    "geiom": {
+      "tags": [
+        "dubstep",
+        "idm",
+        "electronic",
+        "downtempo",
+        "dub"
+      ]
+    },
+    "sebastien leger": {
+      "tags": [
+        "house",
+        "electro",
+        "electro house",
+        "electronic",
+        "techno"
+      ]
+    },
+    "andy moor & ashley wallbridge": {
+      "tags": [
+        "trance",
+        "progressive trance",
+        "vocal trance",
+        "progressive",
+        "electronica"
+      ]
+    },
+    "kcat": {
+      "tags": [
+        "dance",
+        "pop",
+        "house",
+        "female vocalists",
+        "aatw"
+      ]
+    },
+    "the sandbox editor": {
+      "tags": []
+    },
+    "axion": {
+      "tags": [
+        "synthwave",
+        "instrumental",
+        "electro",
+        "footwork",
+        "retrowave"
+      ]
+    },
+    "tritone theory": {
+      "tags": [
+        "dubstep",
+        "grime",
+        "basssss",
+        "bass"
+      ]
+    },
+    "浜崎あゆみ": {
+      "tags": [
+        "j-pop",
+        "japanese",
+        "female vocalists",
+        "jpop",
+        "ayumi hamasaki"
+      ]
+    },
+    "burial & four tet": {
+      "tags": [
+        "dubstep",
+        "electronic",
+        "ambient",
+        "idm",
+        "dub"
+      ]
+    },
+    "kryptic minds": {
+      "tags": [
+        "dubstep",
+        "darkstep",
+        "electronic",
+        "drum and bass",
+        "dnb"
+      ]
+    },
+    "benny page": {
+      "tags": [
+        "drum and bass",
+        "jungle",
+        "dnb",
+        "electronic",
+        "dubstep"
+      ]
+    },
+    "cyrus": {
+      "tags": [
+        "dubstep",
+        "techno",
+        "minimal",
+        "dub",
+        "basic channel"
+      ]
+    },
+    "mrk1": {
+      "tags": [
+        "dubstep",
+        "grime",
+        "electronic",
+        "bass",
+        "planet mu"
+      ]
+    },
+    "ruckspin": {
+      "tags": [
+        "dubstep",
+        "bass",
+        "eletronic",
+        "ambient",
+        "british"
+      ]
+    },
+    "dj hatcha": {
+      "tags": [
+        "dubstep",
+        "grime",
+        "2-step",
+        "uk garage",
+        "two step"
+      ]
+    },
+    "fused forces": {
+      "tags": [
+        "dubstep",
+        "grime",
+        "electronic",
+        "all",
+        "breakstep"
+      ]
+    },
+    "iayd": {
+      "tags": [
+        "chiptune",
+        "8-bit",
+        "electronic",
+        "8bit",
+        "american"
+      ]
+    },
+    "xinon": {
+      "tags": [
+        "chiptune",
+        "8-bit",
+        "electronic",
+        "8bit",
+        "8bitpeoples"
+      ]
+    },
+    "numbernin6": {
+      "tags": [
+        "dubstep",
+        "electronic",
+        "bass",
+        "grime",
+        "american"
+      ]
+    },
+    "dash berlin with cerf, mitiska & jaren": {
+      "tags": [
+        "vocal trance",
+        "trance",
+        "progressive trance",
+        "uplifting trance",
+        "electronic"
+      ]
+    },
+    "ohmna": {
+      "tags": [
+        "trance",
+        "progressive trance",
+        "vocal trance",
+        "chillout",
+        "electronic"
+      ]
+    },
+    "space cowboy": {
+      "tags": [
+        "electronic",
+        "dance",
+        "house",
+        "electro",
+        "french house"
+      ]
+    },
+    "attaca pesante": {
+      "tags": [
+        "funky",
+        "hip hop",
+        "groove"
+      ]
+    },
+    "john o'callaghan": {
+      "tags": [
+        "trance",
+        "progressive trance",
+        "uplifting trance",
+        "vocal trance",
+        "melodic trance"
+      ]
+    },
+    "philippe el sisi": {
+      "tags": [
+        "trance",
+        "uplifting trance",
+        "progressive trance",
+        "melodic trance",
+        "egyptian"
+      ]
+    },
+    "rundown": {
+      "tags": [
+        "hardcore",
+        "metal",
+        "norway",
+        "they all fall",
+        "underground hip-hop"
+      ]
+    },
+    "death from above 1979": {
+      "tags": [
+        "indie rock",
+        "indie",
+        "alternative",
+        "dance punk",
+        "noise rock"
+      ]
+    },
+    "tes la rok": {
+      "tags": [
+        "dubstep",
+        "electronic",
+        "dub",
+        "finnish",
+        "bass"
+      ]
+    },
+    "sebastian": {
+      "tags": [
+        "electronic",
+        "electro",
+        "french",
+        "ed banger",
+        "electronica"
+      ]
+    },
+    "16bit": {
+      "tags": [
+        "dubstep",
+        "electronic",
+        "bass",
+        "16 bit",
+        "techno"
+      ]
+    },
+    "vicarious bliss": {
+      "tags": [
+        "electro",
+        "electronic",
+        "ed banger",
+        "new rave",
+        "electronica"
+      ]
+    },
+    "metrik": {
+      "tags": [
+        "drum and bass",
+        "liquid funk",
+        "neurofunk",
+        "dnb",
+        "drum n bass"
+      ]
+    },
+    "dub terminator": {
+      "tags": [
+        "electronic",
+        "dub",
+        "dubstep",
+        "reggae",
+        "experimental"
+      ]
+    },
+    "evn": {
+      "tags": [
+        "dubstep",
+        "all"
+      ]
+    },
+    "vast vision": {
+      "tags": [
+        "trance",
+        "progressive trance",
+        "uplifting trance",
+        "dutch",
+        "enhanced recordings"
+      ]
+    },
+    "mr miyagi": {
+      "tags": [
+        "electro",
+        "hardcore",
+        "punk",
+        "swedish",
+        "dirty house"
+      ]
+    },
+    "search & destroy": {
+      "tags": [
+        "gabber",
+        "hardcore techno",
+        "early hardcore",
+        "psycore",
+        "dubstep"
+      ]
+    },
+    "armand van helden": {
+      "tags": [
+        "house",
+        "electronic",
+        "dance",
+        "club",
+        "trance"
+      ]
+    },
+    "dnaebeats": {
+      "tags": [
+        "hiphop",
+        "hip hop",
+        "electronic",
+        "dubstep",
+        "bass"
+      ]
+    },
+    "dumb steppas": {
+      "tags": [
+        "dubstep",
+        "massive dubstep",
+        "all",
+        "experimental",
+        "reggae dubstep"
+      ]
+    },
+    "formal mutation": {
+      "tags": [
+        "dubstep",
+        "estonian",
+        "bass",
+        "all"
+      ]
+    },
+    "pendulum": {
+      "tags": [
+        "drum and bass",
+        "electronic",
+        "drum n bass",
+        "dnb",
+        "electronica"
+      ]
+    },
+    "m-.-n": {
+      "tags": [
+        "chiptune",
+        "8-bit",
+        "electronic",
+        "8bit",
+        "gameboy"
+      ]
+    },
+    "dharma intent": {
+      "tags": [
+        "drum and bass",
+        "electronic",
+        "drum'n bass"
+      ]
+    },
+    "cornbeast": {
+      "tags": [
+        "chiptune",
+        "8-bit",
+        "electronic",
+        "8bit",
+        "bitpop"
+      ]
+    },
+    "d1": {
+      "tags": [
+        "dubstep",
+        "electronic",
+        "bass",
+        "dub",
+        "ambient"
+      ]
+    },
+    "lv & untold": {
+      "tags": [
+        "dubstep",
+        "electronic",
+        "duo",
+        "glitch",
+        "lv"
+      ]
+    },
+    "sanguis": {
+      "tags": [
+        "black metal",
+        "melodic black metal",
+        "austrian",
+        "austrian black metal",
+        "extreme metal"
+      ]
+    },
+    "nullsleep": {
+      "tags": [
+        "chiptune",
+        "8-bit",
+        "electronic",
+        "8bit",
+        "8bitpeoples"
+      ]
+    },
+    "major lazer feat. lexx & santigold": {
+      "tags": []
+    },
+    "stu": {
+      "tags": [
+        "chiptune",
+        "8-bit",
+        "electronic",
+        "8bit",
+        "atari"
+      ]
+    },
+    "the ian carey project": {
+      "tags": [
+        "dance",
+        "electronic",
+        "house",
+        "club",
+        "electro house"
+      ]
+    },
+    "gwem and counter reset": {
+      "tags": [
+        "chiptune",
+        "8-bit",
+        "electronic",
+        "8bit",
+        "synthpop"
+      ]
+    },
+    "furlonge": {
+      "tags": [
+        "drum and bass",
+        "liquid funk",
+        "electronic",
+        "all",
+        "d'n'b"
+      ]
+    },
+    "kabz": {
+      "tags": [
+        "dubstep",
+        "progressive house",
+        "filthstep"
+      ]
+    },
+    "skepta": {
+      "tags": [
+        "grime",
+        "dubstep",
+        "hip-hop",
+        "uk garage",
+        "uk"
+      ]
+    },
+    "glomag": {
+      "tags": [
+        "8-bit",
+        "chiptune",
+        "electronic",
+        "8bit",
+        "synthpop"
+      ]
+    },
+    "burial": {
+      "tags": [
+        "dubstep",
+        "ambient",
+        "electronic",
+        "experimental",
+        "electronica"
+      ]
+    },
+    "starpause": {
+      "tags": [
+        "chiptune",
+        "8-bit",
+        "electronic",
+        "8bit",
+        "micromusic"
+      ]
+    },
+    "random": {
+      "tags": [
+        "chiptune",
+        "8-bit",
+        "electronic",
+        "8bit",
+        "8bitpeoples"
+      ]
+    },
+    "akira kiteshi": {
+      "tags": [
+        "dubstep",
+        "glitch",
+        "idm",
+        "electronic",
+        "bass"
+      ]
+    },
+    "chase & status": {
+      "tags": [
+        "drum and bass",
+        "dubstep",
+        "electronic",
+        "dnb",
+        "drum n bass"
+      ]
+    },
+    "8gb": {
+      "tags": [
+        "chiptune",
+        "8-bit",
+        "8bit",
+        "electronic",
+        "experimental"
+      ]
+    },
+    "minusbaby": {
+      "tags": [
+        "chiptune",
+        "8-bit",
+        "8bit",
+        "electronic",
+        "8bitpeoples"
+      ]
+    },
+    "panthers": {
+      "tags": [
+        "post-hardcore",
+        "indie",
+        "indie rock",
+        "rock",
+        "punk"
+      ]
+    },
+    "buy now": {
+      "tags": [
+        "house",
+        "electronic",
+        "electro",
+        "tech house",
+        "techno"
+      ]
+    },
+    "firebrand boy": {
+      "tags": [
+        "8-bit",
+        "chiptune",
+        "electronic",
+        "8bit",
+        "8 bit"
+      ]
+    },
+    "tetradin & advance": {
+      "tags": [
+        "drum and bass",
+        "american",
+        "dnb",
+        "drum n bass",
+        "techstep"
+      ]
+    },
+    "heyoka": {
+      "tags": [
+        "dubstep",
+        "glitch-hop",
+        "glitch",
+        "idm",
+        "electronic"
+      ]
+    },
+    "borgore": {
+      "tags": [
+        "dubstep",
+        "gorestep",
+        "electronic",
+        "experimental",
+        "bass"
+      ]
+    },
+    "upbeats": {
+      "tags": [
+        "drum and bass",
+        "electronic",
+        "zloi djonik",
+        "experimental"
+      ]
+    },
+    "vex'd": {
+      "tags": [
+        "dubstep",
+        "electronic",
+        "grime",
+        "idm",
+        "electronica"
+      ]
+    },
+    "kid sister": {
+      "tags": [
+        "hip-hop",
+        "electronic",
+        "electro hip hop",
+        "hip hop",
+        "electro"
+      ]
+    },
+    "sabrepulse": {
+      "tags": [
+        "8-bit",
+        "chiptune",
+        "breakcore",
+        "nintendocore",
+        "8bit"
+      ]
+    },
+    "rushjet1": {
+      "tags": [
+        "chiptune",
+        "8-bit",
+        "electronic",
+        "8bit",
+        "8bitpeoples"
+      ]
+    },
+    "coova and bud melvin": {
+      "tags": [
+        "chiptune",
+        "experimental",
+        "8-bit",
+        "country",
+        "8bit"
+      ]
+    },
+    "starscream": {
+      "tags": [
+        "chiptune",
+        "8-bit",
+        "electronic",
+        "post-rock",
+        "8bit"
+      ]
+    },
+    "goose": {
+      "tags": [
+        "electronic",
+        "electro",
+        "new rave",
+        "belgian",
+        "belgium"
+      ]
+    },
+    "psidream": {
+      "tags": [
+        "drum and bass",
+        "neurofunk",
+        "techstep",
+        "electronic",
+        "dnb"
+      ]
+    },
+    "loefah": {
+      "tags": [
+        "dubstep",
+        "grime",
+        "electronic",
+        "bass",
+        "dub"
+      ]
+    },
+    "djekowarriorsdancedubstepremi": {
+      "tags": []
+    },
+    "backdraft feat. sporty-o": {
+      "tags": []
+    },
+    "mixed by youngsta": {
+      "tags": []
+    },
+    "saskrotch": {
+      "tags": [
+        "8-bit",
+        "chiptune",
+        "breakcore",
+        "electronic",
+        "8bit"
+      ]
+    },
+    "mr. spastic": {
+      "tags": [
+        "chiptune",
+        "8-bit",
+        "electronic",
+        "8bit",
+        "bitpop"
+      ]
+    },
+    "deadmau5 & kaskade": {
+      "tags": [
+        "progressive house",
+        "house",
+        "electronic",
+        "drum and bass",
+        "trance"
+      ]
+    },
+    "uffie": {
+      "tags": [
+        "electronic",
+        "electroclash",
+        "electropop",
+        "electro",
+        "ed banger"
+      ]
+    },
+    "prodigy": {
+      "tags": [
+        "electronic",
+        "hip-hop",
+        "big beat",
+        "rave",
+        "rap"
+      ]
+    },
+    "paza": {
+      "tags": [
+        "8-bit",
+        "chiptune",
+        "electronic",
+        "8bit",
+        "chiptunes"
+      ]
+    },
+    "perpetuous dreamer": {
+      "tags": [
+        "trance",
+        "vocal trance",
+        "electronic",
+        "dance",
+        "techno"
+      ]
+    },
+    "dev79 ft. edu k": {
+      "tags": []
+    },
+    "mo2": {
+      "tags": [
+        "dnb",
+        "electronic",
+        "kawaii future bass",
+        "blue archive"
+      ]
+    },
+    "reso": {
+      "tags": [
+        "dubstep",
+        "electronic",
+        "grime",
+        "drum and bass",
+        "bass"
+      ]
+    },
+    "tydi": {
+      "tags": [
+        "trance",
+        "progressive trance",
+        "vocal trance",
+        "electronic",
+        "progressive house"
+      ]
+    },
+    "uncle sam": {
+      "tags": [
+        "dubstep",
+        "dub",
+        "reggae",
+        "soul",
+        "rnb"
+      ]
+    },
+    "cotti & cluekid": {
+      "tags": [
+        "dubstep",
+        "grime",
+        "bass",
+        "dub",
+        "electronic"
+      ]
+    },
+    "the others": {
+      "tags": [
+        "dubstep",
+        "bass",
+        "electronic",
+        "dub",
+        "grime"
+      ]
+    },
+    "original sin feat. fexie muiso": {
+      "tags": [
+        "drum and bass",
+        "electronic"
+      ]
+    },
+    "trash80": {
+      "tags": [
+        "chiptune",
+        "8-bit",
+        "electronic",
+        "8bit",
+        "bitpop"
+      ]
+    },
+    "southboy": {
+      "tags": [
+        "techno",
+        "minimal",
+        "luxembourg"
+      ]
+    },
+    "wolfmother": {
+      "tags": [
+        "hard rock",
+        "rock",
+        "stoner rock",
+        "australian",
+        "alternative"
+      ]
+    },
+    "blnd!": {
+      "tags": [
+        "rave",
+        "uk garage",
+        "bassline house"
+      ]
+    },
+    "hd4000": {
+      "tags": [
+        "dubstep",
+        "dub",
+        "all",
+        "wish",
+        "hd4000"
+      ]
+    },
+    "skream & cluekid": {
+      "tags": [
+        "dubstep",
+        "british",
+        "bass",
+        "electronic",
+        "grime"
+      ]
+    },
+    "yerzmyey": {
+      "tags": [
+        "chiptune",
+        "8-bit",
+        "electronic",
+        "8bit",
+        "8bitpeoples"
+      ]
+    },
+    "counterstrike": {
+      "tags": [
+        "drum and bass",
+        "darkstep",
+        "darkside",
+        "dnb",
+        "drum n bass"
+      ]
+    },
+    "kylie minogue": {
+      "tags": [
+        "pop",
+        "dance",
+        "female vocalists",
+        "australian",
+        "electronic"
+      ]
+    },
+    "tydi & dennis sheperd": {
+      "tags": [
+        "trance",
+        "vocal trance",
+        "electronic",
+        "progressive trance",
+        "electronica"
+      ]
+    },
+    "eddie thoneick, erick morillo, milk & sugar": {
+      "tags": []
+    },
+    "03 - marco borsato & guus meeuwis": {
+      "tags": [
+        "pop",
+        "dutch artist",
+        "nederlandstalig",
+        "dutch",
+        "nederpop"
+      ]
+    },
+    "wildstylez": {
+      "tags": [
+        "hardstyle",
+        "dutch",
+        "techno",
+        "hardbass",
+        "jumpstyle"
+      ]
+    },
+    "dj isaac": {
+      "tags": [
+        "hardstyle",
+        "hardcore",
+        "gabber",
+        "happy hardcore",
+        "jumpstyle"
+      ]
+    },
+    "tuneboy": {
+      "tags": [
+        "hardstyle",
+        "italian hardstyle",
+        "qlimax",
+        "techno",
+        "electronic"
+      ]
+    },
+    "pavo": {
+      "tags": [
+        "hardstyle",
+        "electronic",
+        "jumpstyle",
+        "dutch",
+        "fusion records"
+      ]
+    },
+    "bioweapon": {
+      "tags": [
+        "hardstyle",
+        "australian",
+        "electronic",
+        "hardbass",
+        "hardtrance"
+      ]
+    },
+    "smd": {
+      "tags": [
+        "hardstyle",
+        "hardcore",
+        "happy hardcore",
+        "electronic",
+        "rave"
+      ]
+    },
+    "the prophet": {
+      "tags": [
+        "hard techno",
+        "noise",
+        "industrial techno",
+        "dark techno",
+        "gabber"
+      ]
+    },
+    "noisecontrollers": {
+      "tags": [
+        "hardstyle",
+        "jumpstyle",
+        "electronic",
+        "techno",
+        "hardbass"
+      ]
+    },
+    "dj d": {
+      "tags": [
+        "hardcore",
+        "gabber",
+        "hardcore techno",
+        "italian",
+        "mainstream hardcore"
+      ]
+    },
+    "mad dog": {
+      "tags": [
+        "hardcore",
+        "psychedelic rock",
+        "russian",
+        "gabber",
+        "grunge"
+      ]
+    },
+    "alien-t": {
+      "tags": [
+        "hardcore",
+        "hardcore techno"
+      ]
+    },
+    "amnesys ft lenny dee": {
+      "tags": [
+        "hardcore techno",
+        "hardcore"
+      ]
+    },
+    "nosferatu vs mad dog": {
+      "tags": [
+        "hardcore techno"
+      ]
+    },
+    "the stunned guys & art of fighters": {
+      "tags": [
+        "hardcore",
+        "hardcore techno",
+        "gabber",
+        "electronic",
+        "techno"
+      ]
+    },
+    "noize suppressor": {
+      "tags": [
+        "hardcore",
+        "gabber",
+        "mainstream hardcore",
+        "rave",
+        "hardcore techno"
+      ]
+    },
+    "tha playah vs nosferatu": {
+      "tags": [
+        "hardcore techno"
+      ]
+    },
+    "willeke alberti": {
+      "tags": [
+        "levenslied",
+        "dutch",
+        "eurovision",
+        "nederlandstalig",
+        "female vocalists"
+      ]
+    },
+    "endymion vs art of fighters": {
+      "tags": [
+        "hardcore techno",
+        "hardcore",
+        "mainstyle hardcore",
+        "gabber",
+        "mainstyle"
+      ]
+    },
+    "negative a": {
+      "tags": [
+        "hardcore",
+        "gabber",
+        "darkcore",
+        "industrial hardcore",
+        "terror"
+      ]
+    },
+    "evil activities": {
+      "tags": [
+        "hardcore",
+        "gabber",
+        "hardcore techno",
+        "mainstream hardcore",
+        "thunderdome"
+      ]
+    },
+    "unexist vs dj mad dog": {
+      "tags": [
+        "hardcore techno"
+      ]
+    },
+    "negative a & counterfeit": {
+      "tags": [
+        "darkcore",
+        "hardcore",
+        "gabber",
+        "hardcore techno",
+        "industrial hardcore"
+      ]
+    },
+    "roland & sherman": {
+      "tags": [
+        "hardcore",
+        "gabber",
+        "hardcore techno",
+        "techno",
+        "dutch"
+      ]
+    },
+    "the genesis projection": {
+      "tags": [
+        "gabber",
+        "hardcore",
+        "hardcore techno",
+        "industrial hardcore",
+        "darkcore"
+      ]
+    },
+    "unexist": {
+      "tags": [
+        "hardcore",
+        "gabber",
+        "darkcore",
+        "industrial hardcore",
+        "hardcore techno"
+      ]
+    },
+    "animal style": {
+      "tags": [
+        "chiptune",
+        "8-bit",
+        "electronic",
+        "8bit",
+        "psychedelic"
+      ]
+    },
+    "meat beat manifesto": {
+      "tags": [
+        "electronic",
+        "industrial",
+        "dub",
+        "experimental",
+        "electronica"
+      ]
+    },
+    "hunchbak": {
+      "tags": [
+        "drum and bass",
+        "dnb",
+        "drum n bass",
+        "deep drumnbass"
+      ]
+    },
+    "marcus schossow & reeves": {
+      "tags": [
+        "vocal trance"
+      ]
+    },
+    "la roux": {
+      "tags": [
+        "electropop",
+        "electronic",
+        "synthpop",
+        "dance",
+        "indietronica"
+      ]
+    },
+    "dj rabinu ft. kristine": {
+      "tags": []
+    },
+    "mixed by geeneus": {
+      "tags": []
+    },
+    "daddy's groove vs bob sinclar": {
+      "tags": []
+    },
+    "so me": {
+      "tags": [
+        "electro",
+        "electronic",
+        "french",
+        "ed banger",
+        "new rave"
+      ]
+    },
+    "safura": {
+      "tags": [
+        "pop",
+        "eurovision",
+        "rnb",
+        "azerbaijani",
+        "azerbaijan"
+      ]
+    },
+    "abz": {
+      "tags": [
+        "dubstep",
+        "all",
+        "basssss",
+        "drum and bass",
+        "grime"
+      ]
+    },
+    "taio cruz": {
+      "tags": [
+        "rnb",
+        "pop",
+        "hip-hop",
+        "soul",
+        "taio cruz"
+      ]
+    },
+    "adam f & horx feat. redman": {
+      "tags": [
+        "drum and bass",
+        "dubstep",
+        "british"
+      ]
+    },
+    "the widdler": {
+      "tags": [
+        "dubstep",
+        "electronic",
+        "electronica",
+        "dub",
+        "bass"
+      ]
+    },
+    "gatekeeper": {
+      "tags": [
+        "dubstep",
+        "electronic",
+        "heavy metal",
+        "epic heavy metal",
+        "deathcore"
+      ]
+    },
+    "technical itch & kemal": {
+      "tags": [
+        "drum and bass",
+        "darkstep",
+        "techstep",
+        "dnb",
+        "british"
+      ]
+    },
+    "inna": {
+      "tags": [
+        "dance",
+        "house",
+        "electronic",
+        "trance",
+        "romanian"
+      ]
+    },
+    "pest": {
+      "tags": [
+        "black metal",
+        "raw black metal",
+        "ninja tune",
+        "swedish black metal",
+        "swedish"
+      ]
+    },
+    "deathface": {
+      "tags": [
+        "dubstep",
+        "industrial",
+        "breakbeat",
+        "hard electro",
+        "deathstep"
+      ]
+    },
+    "mathhead": {
+      "tags": [
+        "dubstep",
+        "breakcore",
+        "breakbeat",
+        "electronic",
+        "bass"
+      ]
+    },
+    "atreus": {
+      "tags": [
+        "dubstep",
+        "drone doom",
+        "funeral doom",
+        "noise",
+        "all"
+      ]
+    },
+    "virgo": {
+      "tags": [
+        "house",
+        "acid house",
+        "progressive rock",
+        "electronic",
+        "hard rock"
+      ]
+    },
+    "cookie monsta": {
+      "tags": [
+        "dubstep",
+        "electronic",
+        "dirty dubstep",
+        "grime",
+        "dirty"
+      ]
+    },
+    "annie": {
+      "tags": [
+        "pop",
+        "electronic",
+        "norwegian",
+        "female vocalists",
+        "dance"
+      ]
+    },
+    "pacheko": {
+      "tags": [
+        "dubstep",
+        "breakcore",
+        "jungle",
+        "venezuela",
+        "bass"
+      ]
+    },
+    "fracture": {
+      "tags": [
+        "drum and bass",
+        "progressive metal",
+        "power metal",
+        "metal",
+        "jungle"
+      ]
+    },
+    "big world feat. markus binapfl": {
+      "tags": []
+    },
+    "dj stephano & dj adrianno feat. adda": {
+      "tags": []
+    },
+    "mr. oizo": {
+      "tags": [
+        "electronic",
+        "electro",
+        "french",
+        "techno",
+        "electronica"
+      ]
+    },
+    "players please": {
+      "tags": [
+        "house",
+        "electronic",
+        "dance",
+        "electronica",
+        "dancefloor"
+      ]
+    },
+    "technical itch": {
+      "tags": [
+        "drum and bass",
+        "darkstep",
+        "dnb",
+        "electronic",
+        "drum n bass"
+      ]
+    },
+    "d.o.n.s. pres. sabien & alim feat. jerique": {
+      "tags": []
+    },
+    "revl9n": {
+      "tags": [
+        "electroclash",
+        "electronic",
+        "electro",
+        "swedish",
+        "fashionclash"
+      ]
+    },
+    "de bos": {
+      "tags": [
+        "dance",
+        "hip hop",
+        "rnb",
+        "trap",
+        "house"
+      ]
+    },
+    "bd1982": {
+      "tags": [
+        "dubstep",
+        "dub",
+        "electronic",
+        "electronica",
+        "bass"
+      ]
+    },
+    "edmont dantes feat. oz": {
+      "tags": []
+    },
+    "rex mundi": {
+      "tags": [
+        "trance",
+        "progressive trance",
+        "black metal",
+        "electronic",
+        "vocal trance"
+      ]
+    },
+    "radio 538": {
+      "tags": [
+        "dance",
+        "dutch",
+        "podcast",
+        "dj"
+      ]
+    },
+    "thunderheist": {
+      "tags": [
+        "electronic",
+        "dance",
+        "canadian",
+        "electro",
+        "hip-hop"
+      ]
+    },
+    "j-rokk": {
+      "tags": [
+        "dubstep",
+        "west coast",
+        "drum and bass",
+        "rap",
+        "lompoc"
+      ]
+    },
+    "simon patterson": {
+      "tags": [
+        "trance",
+        "progressive trance",
+        "uplifting trance",
+        "tech-trance",
+        "electronic"
+      ]
+    },
+    "caba k.": {
+      "tags": [
+        "electro house"
+      ]
+    },
+    "armand van helden & a-track pres. duck sauce": {
+      "tags": [
+        "deep house"
+      ]
+    },
+    "magnetic man": {
+      "tags": [
+        "dubstep",
+        "electronic",
+        "dub",
+        "bass",
+        "synthesiser"
+      ]
+    },
+    "c99": {
+      "tags": [
+        "dubstep",
+        "filthstep",
+        "electronic",
+        "experimental",
+        "psychedelic"
+      ]
+    },
+    "simian mobile disco": {
+      "tags": [
+        "electronic",
+        "electro",
+        "dance",
+        "new rave",
+        "electronica"
+      ]
+    },
+    "nirvana vs. timbaland feat. soshy & nelly furtado": {
+      "tags": []
+    },
+    "gold panda": {
+      "tags": [
+        "electronic",
+        "chillwave",
+        "psychedelic",
+        "dubstep",
+        "glo-fi"
+      ]
+    },
+    "liquido vs. jason derulo": {
+      "tags": []
+    },
+    "the pass": {
+      "tags": [
+        "indie",
+        "new wave",
+        "synthpop",
+        "indietronica",
+        "indie pop"
+      ]
+    },
+    "the letter p (feat. edward sharpe and the magnetic zeros)": {
+      "tags": []
+    },
+    "lightsoverla": {
+      "tags": [
+        "all"
+      ]
+    },
+    "envision": {
+      "tags": [
+        "hardcore",
+        "straight edge",
+        "youth crew",
+        "hardcore punk",
+        "metalcore"
+      ]
+    },
+    "clockworkmusic": {
+      "tags": []
+    },
+    "mstrkrft feat. john legend": {
+      "tags": [
+        "french",
+        "electro-house"
+      ]
+    },
+    "cicada": {
+      "tags": [
+        "post-rock",
+        "electronic",
+        "dance",
+        "house",
+        "neoclassical"
+      ]
+    },
+    "kanye west": {
+      "tags": [
+        "hip-hop",
+        "rap",
+        "hip hop",
+        "rnb",
+        "kanye west"
+      ]
+    },
+    "magnet & gemma hayes": {
+      "tags": [
+        "chillout",
+        "rock",
+        "indie"
+      ]
+    },
+    "we are trees": {
+      "tags": [
+        "lo-fi",
+        "folk",
+        "indie",
+        "indie pop",
+        "birp"
+      ]
+    },
+    "noah and the whale": {
+      "tags": [
+        "folk",
+        "indie",
+        "indie folk",
+        "british",
+        "folk rock"
+      ]
+    },
+    "ada feat. red house": {
+      "tags": []
+    },
+    "deekline & wizard": {
+      "tags": [
+        "breakbeat",
+        "breaks",
+        "electronic",
+        "nu skool breaks",
+        "dance"
+      ]
+    },
+    "dj tools": {
+      "tags": []
+    },
+    "gun jack": {
+      "tags": [
+        "dubstep",
+        "metal",
+        "bass",
+        "death metal",
+        "basssss"
+      ]
+    },
+    "the black project": {
+      "tags": [
+        "all"
+      ]
+    },
+    "katy b": {
+      "tags": [
+        "dubstep",
+        "electronic",
+        "british",
+        "female vocalists",
+        "funky"
+      ]
+    },
+    "gossip": {
+      "tags": [
+        "indie",
+        "indie rock",
+        "female vocalists",
+        "rock",
+        "electronic"
+      ]
+    },
+    "lange": {
+      "tags": [
+        "trance",
+        "progressive trance",
+        "vocal trance",
+        "electronic",
+        "dance"
+      ]
+    },
+    "excision": {
+      "tags": [
+        "dubstep",
+        "darkstep",
+        "electronic",
+        "grime",
+        "dark"
+      ]
+    },
+    "matteo feat. lora & loredana": {
+      "tags": []
+    },
+    "hd4000 & ceeker": {
+      "tags": [
+        "bass",
+        "dubstep"
+      ]
+    },
+    "alba wings": {
+      "tags": [
+        "dance",
+        "house",
+        "eurodance",
+        "romanian",
+        "romanian pop"
+      ]
+    },
+    "dj fresh": {
+      "tags": [
+        "drum and bass",
+        "electronic",
+        "jungle",
+        "dnb",
+        "drum n bass"
+      ]
+    },
+    "example": {
+      "tags": [
+        "hip-hop",
+        "electronic",
+        "british",
+        "rap",
+        "hip hop"
+      ]
+    },
+    "von d": {
+      "tags": [
+        "dubstep",
+        "breakbeat",
+        "electronic",
+        "french",
+        "experimental"
+      ]
+    },
+    "baby d": {
+      "tags": [
+        "dance",
+        "electronic",
+        "breakbeat",
+        "rave",
+        "old school hardcore"
+      ]
+    },
+    "splash": {
+      "tags": [
+        "jungle",
+        "drum and bass",
+        "electronic",
+        "dnb",
+        "dance"
+      ]
+    },
+    "freestylers": {
+      "tags": [
+        "breakbeat",
+        "electronic",
+        "breaks",
+        "dance",
+        "electronica"
+      ]
+    },
+    "joker": {
+      "tags": [
+        "dubstep",
+        "grime",
+        "electronic",
+        "wonky",
+        "bass"
+      ]
+    },
+    "foreign beggars": {
+      "tags": [
+        "hip-hop",
+        "grime",
+        "rap",
+        "dubstep",
+        "uk hip hop"
+      ]
+    },
+    "laid blak": {
+      "tags": [
+        "reggae",
+        "dub",
+        "dubstep",
+        "ska",
+        "smoke up"
+      ]
+    },
+    "mr lager": {
+      "tags": [
+        "dubstep",
+        "chillout",
+        "all",
+        "electronic"
+      ]
+    },
+    "jakes": {
+      "tags": [
+        "dubstep",
+        "drum and bass",
+        "electronic",
+        "bass",
+        "dnb"
+      ]
+    },
+    "matt-u": {
+      "tags": [
+        "dubstep",
+        "drum and bass",
+        "electronic",
+        "all",
+        "liquid funk"
+      ]
+    },
+    "plastician": {
+      "tags": [
+        "dubstep",
+        "grime",
+        "electronic",
+        "dub",
+        "uk"
+      ]
+    },
+    "kryptic minds & youngsta": {
+      "tags": [
+        "dubstep",
+        "dark",
+        "deep",
+        "distortion",
+        "bass"
+      ]
+    },
+    "zed bias": {
+      "tags": [
+        "uk garage",
+        "dubstep",
+        "drum and bass",
+        "2 step",
+        "2-step"
+      ]
+    },
+    "gemmy": {
+      "tags": [
+        "dubstep",
+        "wonky",
+        "bass",
+        "electronic",
+        "bristol"
+      ]
+    },
+    "ld": {
+      "tags": [
+        "dubstep",
+        "electronic",
+        "dub",
+        "grime",
+        "drill"
+      ]
+    },
+    "heny g": {
+      "tags": [
+        "dubstep",
+        "ambient",
+        "electronic",
+        "bass",
+        "rhythm factory"
+      ]
+    },
+    "lost": {
+      "tags": [
+        "crust",
+        "dubstep",
+        "post-hardcore",
+        "punk",
+        "hardcore"
+      ]
+    },
+    "tunnidge": {
+      "tags": [
+        "dubstep",
+        "electronic",
+        "bass",
+        "dub",
+        "deep"
+      ]
+    },
+    "kulture": {
+      "tags": [
+        "dubstep",
+        "electronic",
+        "dub",
+        "bass",
+        "downtempo"
+      ]
+    },
+    "pavelow": {
+      "tags": [
+        "dubstyle",
+        "hardstyle",
+        "dubstep",
+        "hardstep",
+        "dubcore"
+      ]
+    },
+    "the postal service": {
+      "tags": [
+        "indie",
+        "electronic",
+        "indie pop",
+        "alternative",
+        "electronica"
+      ]
+    },
+    "ceeryl & laurent pepper": {
+      "tags": []
+    },
+    "michael jackson": {
+      "tags": [
+        "pop",
+        "dance",
+        "soul",
+        "funk",
+        "king of pop"
+      ]
+    },
+    "mark knight vs. koen groeneveld": {
+      "tags": []
+    },
+    "dumbsteppaz vs. baby": {
+      "tags": [
+        "dubstep",
+        "massive dubstep",
+        "all",
+        "experimental",
+        "reggae dubstep"
+      ]
+    },
+    "laidback luke & gregor salto feat. mavis acquah": {
+      "tags": [
+        "house",
+        "trance",
+        "electronic"
+      ]
+    },
+    "limp bizkit": {
+      "tags": [
+        "nu metal",
+        "rapcore",
+        "alternative",
+        "rock",
+        "metal"
+      ]
+    },
+    "clubbin 18-06-10": {
+      "tags": []
+    },
+    "syke'n'sugarstarr & dbn feat. cosmo klein": {
+      "tags": [
+        "house"
+      ]
+    },
+    "eddie thoneick feat. shermanology": {
+      "tags": []
+    },
+    "olav basoski": {
+      "tags": [
+        "house",
+        "dance",
+        "club",
+        "electronic",
+        "electro"
+      ]
+    },
+    "tc": {
+      "tags": [
+        "drum and bass",
+        "dubstep",
+        "dnb",
+        "clownstep",
+        "jump up"
+      ]
+    },
+    "wc experience": {
+      "tags": [
+        "home collection",
+        "rock",
+        "dutch",
+        "netherlands",
+        "live"
+      ]
+    },
+    "sugarcult": {
+      "tags": [
+        "punk rock",
+        "rock",
+        "alternative",
+        "punk",
+        "pop punk"
+      ]
+    },
+    "franco maldini": {
+      "tags": [
+        "house"
+      ]
+    },
+    "chimpo": {
+      "tags": [
+        "dubstep",
+        "grime",
+        "all",
+        "dub",
+        "electronic"
+      ]
+    },
+    "ikonika": {
+      "tags": [
+        "dubstep",
+        "electronic",
+        "hyperdub",
+        "wonky",
+        "dub"
+      ]
+    },
+    "shayrine": {
+      "tags": []
+    },
+    "erwtenpeller": {
+      "tags": [
+        "electronic",
+        "dubstep",
+        "jc",
+        "stripewaves"
+      ]
+    },
+    "lung": {
+      "tags": [
+        "dubstep",
+        "chillout",
+        "drum and bass",
+        "experimental",
+        "deep dubstep"
+      ]
+    },
+    "hd4000 & the widdler": {
+      "tags": [
+        "dubstep"
+      ]
+    },
+    "she is danger": {
+      "tags": [
+        "dubstep",
+        "electronica",
+        "dub",
+        "electronic",
+        "trip-hop"
+      ]
+    },
+    "lady gaga": {
+      "tags": [
+        "pop",
+        "dance",
+        "electronic",
+        "female vocalists",
+        "female vocalist"
+      ]
+    },
+    "genji yoshida": {
+      "tags": [
+        "house",
+        "electronic",
+        "electro house",
+        "progressive house"
+      ]
+    },
+    "the gaslight anthem": {
+      "tags": [
+        "punk rock",
+        "rock",
+        "punk",
+        "folk punk",
+        "indie"
+      ]
+    },
+    "artificial intelligence": {
+      "tags": [
+        "drum and bass",
+        "liquid funk",
+        "jungle",
+        "dnb",
+        "electronic"
+      ]
+    },
+    "bare noize": {
+      "tags": [
+        "dubstep",
+        "grime",
+        "filthstep",
+        "electronic",
+        "british"
+      ]
+    },
+    "vermin": {
+      "tags": [
+        "death metal",
+        "dubstep",
+        "swedish death metal",
+        "metal",
+        "thrash metal"
+      ]
+    },
+    "synkro": {
+      "tags": [
+        "dubstep",
+        "future garage",
+        "uk garage",
+        "electronic",
+        "2-step"
+      ]
+    },
+    "friske & perpetuum": {
+      "tags": [
+        "darkstep",
+        "drum and bass",
+        "techstep",
+        "british"
+      ]
+    },
+    "hd4000 & voodoosteamboat": {
+      "tags": [
+        "dubstep"
+      ]
+    },
+    "tek-one": {
+      "tags": [
+        "dubstep",
+        "electronic",
+        "hardcore",
+        "live dub",
+        "filthstep"
+      ]
+    },
+    "killa & instinct": {
+      "tags": [
+        "dubstep"
+      ]
+    },
+    "culprate": {
+      "tags": [
+        "dubstep",
+        "neurohop",
+        "neurofunk",
+        "future garage",
+        "idm"
+      ]
+    },
+    "tomcraft & jerome isma-ae": {
+      "tags": [
+        "progressive trance",
+        "trance",
+        "house",
+        "electronic",
+        "electronica"
+      ]
+    },
+    "mark instinct": {
+      "tags": [
+        "dubstep",
+        "filthstep",
+        "darkstep",
+        "electronic",
+        "bass"
+      ]
+    },
+    "daladubz": {
+      "tags": [
+        "dubstep",
+        "filthstep",
+        "gorestep",
+        "sweden",
+        "swedish filthstep"
+      ]
+    },
+    "medison ft. skrein": {
+      "tags": [
+        "dubstep",
+        "filthstep",
+        "electronic",
+        "electronica",
+        "basssss"
+      ]
+    },
+    "chasing shadows": {
+      "tags": [
+        "dubstep",
+        "drum and bass",
+        "heavy dubstep",
+        "electronic",
+        "bass"
+      ]
+    },
+    "dj darkside": {
+      "tags": [
+        "dubstep",
+        "grime",
+        "dub",
+        "sweden",
+        "bass"
+      ]
+    },
+    "zeds dead/zeds dead/zeds dead": {
+      "tags": []
+    },
+    "filo & peri feat. aruna": {
+      "tags": [
+        "vocal trance",
+        "trance",
+        "electronic",
+        "progressive trance",
+        "uplifting trance"
+      ]
+    },
+    "shock one": {
+      "tags": [
+        "drum and bass",
+        "liquid funk",
+        "dnb",
+        "drum n bass",
+        "electronic"
+      ]
+    },
+    "audio": {
+      "tags": [
+        "drum and bass",
+        "darkstep",
+        "neurofunk",
+        "darkside",
+        "dnb"
+      ]
+    },
+    "black sun empire & jade": {
+      "tags": [
+        "neurofunk",
+        "drum and bass",
+        "hardstep",
+        "drum and"
+      ]
+    },
+    "subwave": {
+      "tags": [
+        "drum and bass",
+        "liquid funk",
+        "dnb",
+        "drum n bass",
+        "russian"
+      ]
+    },
+    "danny byrd feat. i-kay": {
+      "tags": [
+        "drum and bass",
+        "drum'n'bass",
+        "break beats",
+        "drum & bass"
+      ]
+    },
+    "vato gonzalez": {
+      "tags": [
+        "dirty house",
+        "house",
+        "dutch",
+        "electronic",
+        "dance"
+      ]
+    },
+    "sub focus feat. coco": {
+      "tags": [
+        "dubstep",
+        "drum´n´bass"
+      ]
+    },
+    "flux pavilion": {
+      "tags": [
+        "dubstep",
+        "electronic",
+        "bass",
+        "filthstep",
+        "heavy dubstep"
+      ]
+    },
+    "u.k. apachi & shy fx": {
+      "tags": [
+        "all",
+        "drum and bass",
+        "dubstep"
+      ]
+    },
+    "wtf?! & dead prez": {
+      "tags": [
+        "hip-hop",
+        "dub",
+        "rap",
+        "hip hop",
+        "bass"
+      ]
+    },
+    "crissy criss & youngman": {
+      "tags": [
+        "dubstep",
+        "electronic",
+        "drumstep",
+        "drum and bass",
+        "all"
+      ]
+    },
+    "redlight feat. ms dynamite": {
+      "tags": []
+    },
+    "logistics": {
+      "tags": [
+        "drum and bass",
+        "liquid funk",
+        "dnb",
+        "drum n bass",
+        "hospital records"
+      ]
+    },
+    "kaskade & deadmau5": {
+      "tags": [
+        "progressive house",
+        "house",
+        "trance",
+        "electro",
+        "dubstep"
+      ]
+    },
+    "cyantific & logistics": {
+      "tags": [
+        "drum and bass",
+        "liquid funk",
+        "drum n bass",
+        "drum'n'bass",
+        "jungle"
+      ]
+    },
+    "tensnake": {
+      "tags": [
+        "house",
+        "disco",
+        "nu disco",
+        "electronic",
+        "electro"
+      ]
+    },
+    "ashburner/ashburner/ashburner": {
+      "tags": [
+        "dub-step"
+      ]
+    },
+    "kanji kinetic": {
+      "tags": [
+        "dubstep",
+        "speed garage",
+        "bassline house",
+        "rave",
+        "bassline"
+      ]
+    },
+    "freq nasty vs. bassnectar": {
+      "tags": []
+    },
+    "dj q feat. slick don": {
+      "tags": []
+    },
+    "drumsound & bassline smith": {
+      "tags": [
+        "drum and bass",
+        "dubstep",
+        "jungle",
+        "drum n bass",
+        "dnb"
+      ]
+    },
+    "bar 9/bar 9/bar 9": {
+      "tags": [
+        "dubstep"
+      ]
+    },
+    "l.d.": {
+      "tags": [
+        "dubstep",
+        "electronic",
+        "dub",
+        "grime",
+        "all"
+      ]
+    },
+    "cookie monsta/cookie monsta/cookie monsta": {
+      "tags": []
+    },
+    "jaymo & andy george feat. j2k": {
+      "tags": []
+    },
+    "party dark": {
+      "tags": [
+        "hip hop",
+        "rap",
+        "dance",
+        "house",
+        "electrohouse"
+      ]
+    },
+    "t2 feat. craig david": {
+      "tags": []
+    },
+    "cooh & dj hidden": {
+      "tags": [
+        "darkstep",
+        "drum and bass",
+        "techstep",
+        "hardstep",
+        "dnb"
+      ]
+    },
+    "tiesto vs. diplo": {
+      "tags": [
+        "electronic",
+        "dance",
+        "mashup"
+      ]
+    },
+    "excision & datsik/excision & datsik/excision & datsik/excision & datsik/excision & datsik": {
+      "tags": []
+    },
+    "danny byrd": {
+      "tags": [
+        "drum and bass",
+        "liquid funk",
+        "hospital records",
+        "dnb",
+        "drum n bass"
+      ]
+    },
+    "shapeshifter": {
+      "tags": [
+        "drum and bass",
+        "liquid funk",
+        "electronic",
+        "new zealand",
+        "dnb"
+      ]
+    },
+    "blame": {
+      "tags": [
+        "drum and bass",
+        "jungle",
+        "electronic",
+        "drum n bass",
+        "dnb"
+      ]
+    },
+    "brookes brothers": {
+      "tags": [
+        "drum and bass",
+        "liquid funk",
+        "dnb",
+        "drum n bass",
+        "breakbeat kaos"
+      ]
+    },
+    "netsky": {
+      "tags": [
+        "drum and bass",
+        "liquid funk",
+        "breakbeat",
+        "drum n bass",
+        "liquid"
+      ]
+    },
+    "afrojack feat. eva simons": {
+      "tags": [
+        "dance",
+        "house",
+        "electronic",
+        "dubstep",
+        "progressive house"
+      ]
+    },
+    "siren": {
+      "tags": [
+        "heavy metal",
+        "progressive metal",
+        "dubstep",
+        "drum and bass",
+        "all"
+      ]
+    },
+    "devnik": {
+      "tags": [
+        "dubstep",
+        "filthstep",
+        "electro",
+        "electronic",
+        "dutch"
+      ]
+    },
+    "gyptian": {
+      "tags": [
+        "reggae",
+        "dancehall",
+        "gyptian",
+        "roots reggae",
+        "rasta"
+      ]
+    },
+    "katy perry/katy perry/katy perry/katy perry/katy perry": {
+      "tags": []
+    },
+    "skism": {
+      "tags": [
+        "dubstep",
+        "electronic",
+        "idm",
+        "electronica",
+        "12rec"
+      ]
+    },
+    "futurebound": {
+      "tags": [
+        "drum and bass",
+        "united kingdom",
+        "neurofunk",
+        "electronic",
+        "drum'n'bass"
+      ]
+    },
+    "jimmy dub feat. flavius": {
+      "tags": []
+    },
+    "flux pavilion & erebus": {
+      "tags": [
+        "electronic",
+        "dubstep"
+      ]
+    },
+    "kelly dean & steady": {
+      "tags": [
+        "dubstep",
+        "electronic"
+      ]
+    },
+    "funtcase/funtcase/funtcase": {
+      "tags": []
+    },
+    "dabruck & klein feat. michael feiner": {
+      "tags": []
+    },
+    "cooh & lucio de rimanez": {
+      "tags": [
+        "technoid",
+        "techstep",
+        "drum and bass",
+        "darkstep",
+        "hardstep"
+      ]
+    },
+    "liviu hodor feat. tara": {
+      "tags": [
+        "trance",
+        "pop",
+        "dance",
+        "electronic",
+        "romanian"
+      ]
+    },
+    "dayn/dayn/dayn": {
+      "tags": []
+    },
+    "fraans & christopher": {
+      "tags": []
+    },
+    "alex gaudino": {
+      "tags": [
+        "house",
+        "dance",
+        "electronic",
+        "club",
+        "electronica"
+      ]
+    },
+    "genotype": {
+      "tags": [
+        "drum and bass",
+        "techstep",
+        "all",
+        "dnb",
+        "minimal drum and bass"
+      ]
+    },
+    "cooh": {
+      "tags": [
+        "drum and bass",
+        "darkstep",
+        "hardstep",
+        "dnb",
+        "drum n bass"
+      ]
+    },
+    "mc dany": {
+      "tags": [
+        "romanian",
+        "dance"
+      ]
+    },
+    "high rankin/high rankin/high rankin/high rankin/high rankin": {
+      "tags": []
+    },
+    "sick puppies": {
+      "tags": [
+        "alternative rock",
+        "rock",
+        "hard rock",
+        "alternative",
+        "australian"
+      ]
+    },
+    "hooky": {
+      "tags": [
+        "dubstep",
+        "punk",
+        "pop punk",
+        "electronic",
+        "punk rock"
+      ]
+    },
+    "tim berg": {
+      "tags": [
+        "house",
+        "dance",
+        "electronic",
+        "swedish",
+        "tim berg"
+      ]
+    },
+    "london elektricity vs. logistics": {
+      "tags": [
+        "jungle",
+        "drum and bass",
+        "mash-ups"
+      ]
+    },
+    "logistics & illskillz": {
+      "tags": []
+    },
+    "fugative": {
+      "tags": [
+        "rap",
+        "hip-hop",
+        "hip-hop/rap",
+        "pop",
+        "uk music"
+      ]
+    },
+    "the wideboys & majestic": {
+      "tags": [
+        "dubstep"
+      ]
+    },
+    "agent x & ultra feat. tinie tempah": {
+      "tags": []
+    },
+    "coven/coven/coven": {
+      "tags": []
+    },
+    "tunnidge and cyrus": {
+      "tags": [
+        "dubstep"
+      ]
+    },
+    "kai & kyle": {
+      "tags": [
+        "deep house"
+      ]
+    },
+    "lil' wayne": {
+      "tags": [
+        "hip-hop",
+        "rap",
+        "dirty south",
+        "hip hop",
+        "southern rap"
+      ]
+    },
+    "pryda": {
+      "tags": [
+        "progressive house",
+        "house",
+        "electronic",
+        "electro",
+        "progressive"
+      ]
+    },
+    "jme & tempa t": {
+      "tags": []
+    },
+    "excision & datsik": {
+      "tags": [
+        "dubstep",
+        "filthstep",
+        "electronic",
+        "grime",
+        "brostep"
+      ]
+    },
+    "george lenton": {
+      "tags": [
+        "dubstep",
+        "all",
+        "british",
+        "beats",
+        "bass"
+      ]
+    },
+    "mixed by dj disaszt": {
+      "tags": [
+        "drum and bass"
+      ]
+    },
+    "dnbarena": {
+      "tags": []
+    },
+    "jokers of the scene": {
+      "tags": [
+        "electronic",
+        "electro",
+        "canadian",
+        "dance",
+        "mashup"
+      ]
+    },
+    "s-x": {
+      "tags": [
+        "grime",
+        "trap",
+        "electronic",
+        "dubstep",
+        "instrumental grime"
+      ]
+    },
+    "metrik vs smith & selway": {
+      "tags": []
+    },
+    "demon": {
+      "tags": [
+        "heavy metal",
+        "nwobhm",
+        "hard rock",
+        "metal",
+        "british"
+      ]
+    },
+    "medison feat. skrein": {
+      "tags": [
+        "dubstep",
+        "filthstep",
+        "electronic",
+        "electronica",
+        "basssss"
+      ]
+    },
+    "original sin": {
+      "tags": [
+        "drum and bass",
+        "black metal",
+        "depressive black metal",
+        "speed metal",
+        "chinese black metal"
+      ]
+    },
+    "schema & sextet": {
+      "tags": []
+    },
+    "whisker twister": {
+      "tags": [
+        "dubstep",
+        "grime",
+        "rozpierdol",
+        "electronic",
+        "experimental"
+      ]
+    },
+    "daladubz/daladubz/daladubz": {
+      "tags": []
+    },
+    "define & infiltrata": {
+      "tags": []
+    },
+    "jacob plant": {
+      "tags": [
+        "dubstep",
+        "electro house",
+        "house",
+        "electronic",
+        "dance"
+      ]
+    },
+    "project bassline": {
+      "tags": [
+        "electronic",
+        "dubstep",
+        "electro",
+        "drum and bass",
+        "drum'n'bass"
+      ]
+    },
+    "riva starr feat. rettore": {
+      "tags": [
+        "house"
+      ]
+    },
+    "the upbeats": {
+      "tags": [
+        "drum and bass",
+        "neurofunk",
+        "dnb",
+        "drum n bass",
+        "breakbeat"
+      ]
+    },
+    "daft punk": {
+      "tags": [
+        "electronic",
+        "house",
+        "dance",
+        "techno",
+        "electronica"
+      ]
+    },
+    "professor green": {
+      "tags": [
+        "hip-hop",
+        "grime",
+        "rap",
+        "uk",
+        "uk hip-hop"
+      ]
+    },
+    "level 67/level 67/level 67": {
+      "tags": []
+    },
+    "garage jams vs kcat": {
+      "tags": [
+        "house",
+        "electro",
+        "female vocalists",
+        "garage",
+        "vocal house"
+      ]
+    },
+    "giant": {
+      "tags": [
+        "hard rock",
+        "dubstep",
+        "aor",
+        "post-metal",
+        "sludge"
+      ]
+    },
+    "dj naffie": {
+      "tags": []
+    },
+    "ed rush & optical": {
+      "tags": [
+        "drum and bass",
+        "neurofunk",
+        "jungle",
+        "dnb",
+        "drum n bass"
+      ]
+    },
+    "zinc": {
+      "tags": [
+        "drum and bass",
+        "punk",
+        "electronic",
+        "punk rock",
+        "hardcore punk"
+      ]
+    },
+    "clubroot": {
+      "tags": [
+        "dubstep",
+        "ambient",
+        "electronic",
+        "idm",
+        "atmospheric"
+      ]
+    },
+    "": {
+      "tags": []
+    },
+    "dreadzone/dreadzone/dreadzone": {
+      "tags": []
+    },
+    "thomas feat. john puzzle": {
+      "tags": []
+    },
+    "goldrush": {
+      "tags": [
+        "dubstep",
+        "indie rock",
+        "rock",
+        "indie",
+        "electronic"
+      ]
+    },
+    "dream & dantini.": {
+      "tags": [
+        "dubstep",
+        "heavy dubstep"
+      ]
+    },
+    "mumford & sons": {
+      "tags": [
+        "folk",
+        "indie",
+        "british",
+        "acoustic",
+        "bluegrass"
+      ]
+    },
+    "wideboys feat. clare evers": {
+      "tags": [
+        "uk",
+        "garage",
+        "2step"
+      ]
+    },
+    "bassnectar": {
+      "tags": [
+        "dubstep",
+        "electronic",
+        "breakbeat",
+        "glitch",
+        "breaks"
+      ]
+    },
+    "dj cable vs. joker & ginz vs. three 6 mafia/dj cable vs. joker & ginz vs. three 6 mafia/dj cable vs. joker & ginz vs. three 6 mafia": {
+      "tags": []
+    },
+    "cheshire/cheshire/cheshire/cheshire/cheshire": {
+      "tags": []
+    },
+    "bazooka": {
+      "tags": [
+        "speedcore",
+        "hardcore",
+        "breakcore",
+        "gabber",
+        "new wave"
+      ]
+    },
+    "todd edwards": {
+      "tags": [
+        "house",
+        "uk garage",
+        "electronic",
+        "garage",
+        "2step"
+      ]
+    },
+    "sluggo": {
+      "tags": [
+        "dubstep",
+        "punk rock",
+        "hardcore punk",
+        "punk",
+        "filthstep"
+      ]
+    },
+    "atari era": {
+      "tags": [
+        "electronic",
+        "electro"
+      ]
+    },
+    "kaiser": {
+      "tags": [
+        "techno",
+        "drum and bass",
+        "stoner rock",
+        "black metal",
+        "darkstep"
+      ]
+    },
+    "u2": {
+      "tags": [
+        "rock",
+        "classic rock",
+        "irish",
+        "alternative",
+        "pop"
+      ]
+    },
+    "dj potentz": {
+      "tags": [
+        "dubstep",
+        "grime",
+        "all",
+        "uk garage"
+      ]
+    },
+    "bachman-turner overdrive": {
+      "tags": [
+        "classic rock",
+        "rock",
+        "hard rock",
+        "canadian",
+        "boogie rock"
+      ]
+    },
+    "wideboys & majestic feat b-live & boy better know": {
+      "tags": [
+        "skint",
+        "dubstep"
+      ]
+    },
+    "dream/dream/dream": {
+      "tags": []
+    },
+    "math head": {
+      "tags": [
+        "dubstep",
+        "breakcore",
+        "grime",
+        "electronic",
+        "bass"
+      ]
+    },
+    "unitz": {
+      "tags": [
+        "dubstep",
+        "grime",
+        "electronic",
+        "dub",
+        "british"
+      ]
+    },
+    "buzzcocks": {
+      "tags": [
+        "punk",
+        "punk rock",
+        "british",
+        "new wave",
+        "rock"
+      ]
+    },
+    "bryan adams": {
+      "tags": [
+        "rock",
+        "classic rock",
+        "pop",
+        "canadian",
+        "singer-songwriter"
+      ]
+    },
+    "andy taylor feat. dimitri vegas & like mike": {
+      "tags": []
+    },
+    "beardyman": {
+      "tags": [
+        "beatbox",
+        "hip-hop",
+        "electronic",
+        "dubstep",
+        "improvisation"
+      ]
+    },
+    "gary moore": {
+      "tags": [
+        "blues rock",
+        "blues",
+        "hard rock",
+        "rock",
+        "classic rock"
+      ]
+    },
+    "diesel": {
+      "tags": [
+        "dubstep",
+        "rock",
+        "alternative rock",
+        "filthstep",
+        "grunge"
+      ]
+    },
+    "vitamin string quartet": {
+      "tags": [
+        "instrumental",
+        "classical",
+        "covers",
+        "strings",
+        "tribute"
+      ]
+    },
+    "system of a down": {
+      "tags": [
+        "alternative metal",
+        "metal",
+        "nu metal",
+        "rock",
+        "alternative"
+      ]
+    },
+    "spoon": {
+      "tags": [
+        "indie rock",
+        "indie",
+        "alternative",
+        "rock",
+        "indie pop"
+      ]
+    },
+    "ok go": {
+      "tags": [
+        "indie",
+        "indie rock",
+        "alternative",
+        "rock",
+        "alternative rock"
+      ]
+    },
+    "the futureheads": {
+      "tags": [
+        "indie rock",
+        "indie",
+        "british",
+        "rock",
+        "alternative"
+      ]
+    },
+    "imogen heap": {
+      "tags": [
+        "electronic",
+        "female vocalists",
+        "indie",
+        "alternative",
+        "singer-songwriter"
+      ]
+    },
+    "pinback": {
+      "tags": [
+        "indie rock",
+        "indie",
+        "alternative",
+        "indie pop",
+        "rock"
+      ]
+    },
+    "a.c. newman": {
+      "tags": [
+        "indie",
+        "canadian",
+        "indie rock",
+        "singer-songwriter",
+        "indie pop"
+      ]
+    },
+    "flunk": {
+      "tags": [
+        "trip-hop",
+        "chillout",
+        "electronic",
+        "downtempo",
+        "female vocalists"
+      ]
+    },
+    "beck": {
+      "tags": [
+        "alternative",
+        "indie",
+        "singer-songwriter",
+        "rock",
+        "indie rock"
+      ]
+    },
+    "aqueduct": {
+      "tags": [
+        "indie",
+        "electronic",
+        "indie rock",
+        "alternative",
+        "rock"
+      ]
+    },
+    "the reindeer section": {
+      "tags": [
+        "indie",
+        "indie rock",
+        "scottish",
+        "alternative",
+        "indie pop"
+      ]
+    },
+    "finntroll": {
+      "tags": [
+        "folk metal",
+        "black metal",
+        "viking metal",
+        "finnish",
+        "metal"
+      ]
+    },
+    "korn": {
+      "tags": [
+        "nu metal",
+        "metal",
+        "alternative",
+        "rock",
+        "nu-metal"
+      ]
+    },
+    "slipknot": {
+      "tags": [
+        "nu metal",
+        "metal",
+        "heavy metal",
+        "nu-metal",
+        "rock"
+      ]
+    },
+    "equilibrium": {
+      "tags": [
+        "folk metal",
+        "viking metal",
+        "pagan metal",
+        "german",
+        "metal"
+      ]
+    },
+    "blue sky black death": {
+      "tags": [
+        "instrumental hip-hop",
+        "hip-hop",
+        "abstract hip-hop",
+        "electronic",
+        "underground hip-hop"
+      ]
+    },
+    "skrillex": {
+      "tags": [
+        "dubstep",
+        "electronic",
+        "breakcore",
+        "electro",
+        "electronica"
+      ]
+    },
+    "laidback luke": {
+      "tags": [
+        "house",
+        "electronic",
+        "electro",
+        "techno",
+        "electronica"
+      ]
+    },
+    "foo fighters": {
+      "tags": [
+        "rock",
+        "alternative rock",
+        "grunge",
+        "alternative",
+        "hard rock"
+      ]
+    },
+    "string tribute players": {
+      "tags": [
+        "instrumental",
+        "covers",
+        "symphonic",
+        "all",
+        "classical"
+      ]
+    },
+    "south": {
+      "tags": [
+        "indie",
+        "indie rock",
+        "britpop",
+        "alternative",
+        "rock"
+      ]
+    },
+    "syd matters": {
+      "tags": [
+        "indie",
+        "singer-songwriter",
+        "french",
+        "folk",
+        "alternative"
+      ]
+    },
+    "beastie boys": {
+      "tags": [
+        "hip-hop",
+        "rap",
+        "alternative",
+        "hip hop",
+        "rock"
+      ]
+    },
+    "bell x1": {
+      "tags": [
+        "irish",
+        "indie",
+        "indie rock",
+        "alternative",
+        "rock"
+      ]
+    },
+    "rock kills kid": {
+      "tags": [
+        "indie rock",
+        "indie",
+        "rock",
+        "alternative",
+        "alternative rock"
+      ]
+    },
+    "the 88": {
+      "tags": [
+        "indie",
+        "indie rock",
+        "rock",
+        "indie pop",
+        "alternative"
+      ]
+    },
+    "the m's": {
+      "tags": [
+        "indie rock",
+        "indie",
+        "chicago",
+        "indie pop",
+        "daytrotter"
+      ]
+    },
+    "sufjan stevens": {
+      "tags": [
+        "folk",
+        "indie",
+        "singer-songwriter",
+        "alternative",
+        "indie rock"
+      ]
+    },
+    "mates of state": {
+      "tags": [
+        "indie",
+        "indie pop",
+        "indie rock",
+        "female vocalists",
+        "rock"
+      ]
+    },
+    "john paul white": {
+      "tags": [
+        "singer-songwriter",
+        "indie",
+        "americana",
+        "american",
+        "usa"
+      ]
+    },
+    "jem": {
+      "tags": [
+        "female vocalists",
+        "pop",
+        "indie",
+        "alternative",
+        "electronic"
+      ]
+    },
+    "goldspot": {
+      "tags": [
+        "indie",
+        "indie rock",
+        "alternative",
+        "indie pop",
+        "alternative pop"
+      ]
+    },
+    "ashtar command": {
+      "tags": [
+        "indie",
+        "chillout",
+        "psychedelic",
+        "mellow",
+        "alternative"
+      ]
+    },
+    "lady sovereign": {
+      "tags": [
+        "grime",
+        "hip-hop",
+        "british",
+        "rap",
+        "female vocalists"
+      ]
+    },
+    "matt pond pa": {
+      "tags": [
+        "indie",
+        "indie rock",
+        "singer-songwriter",
+        "indie pop",
+        "alternative"
+      ]
+    },
+    "tally hall": {
+      "tags": [
+        "indie",
+        "rock",
+        "alternative",
+        "indie pop",
+        "indie rock"
+      ]
+    },
+    "band of horses": {
+      "tags": [
+        "indie",
+        "indie rock",
+        "alternative",
+        "alt-country",
+        "rock"
+      ]
+    },
+    "jet": {
+      "tags": [
+        "rock",
+        "alternative rock",
+        "alternative",
+        "indie",
+        "indie rock"
+      ]
+    },
+    "rogue wave": {
+      "tags": [
+        "indie",
+        "indie rock",
+        "indie pop",
+        "alternative",
+        "rock"
+      ]
+    },
+    "cobra verde": {
+      "tags": [
+        "rock",
+        "indie",
+        "indie rock",
+        "true blood",
+        "soundtrack"
+      ]
+    },
+    "joseph arthur": {
+      "tags": [
+        "singer-songwriter",
+        "indie",
+        "folk",
+        "alternative",
+        "indie rock"
+      ]
+    },
+    "alexi murdoch": {
+      "tags": [
+        "singer-songwriter",
+        "folk",
+        "acoustic",
+        "indie",
+        "mellow"
+      ]
+    },
+    "12th planet": {
+      "tags": [
+        "dubstep",
+        "electronic",
+        "hip-hop",
+        "experimental",
+        "electronica"
+      ]
+    },
+    "tomba": {
+      "tags": [
+        "dubstep",
+        "filthstep",
+        "electronic",
+        "bass",
+        "experimental"
+      ]
+    },
+    "boys like girls": {
+      "tags": [
+        "pop punk",
+        "alternative",
+        "rock",
+        "emo",
+        "indie"
+      ]
+    },
+    "don dixon": {
+      "tags": [
+        "power pop",
+        "pop",
+        "singer-songwriter",
+        "rock",
+        "soul"
+      ]
+    },
+    "coleman hawkins": {
+      "tags": [
+        "jazz",
+        "saxophone",
+        "bebop",
+        "swing",
+        "tenor sax"
+      ]
+    },
+    "charttraxx karaoke": {
+      "tags": [
+        "all"
+      ]
+    },
+    "my chemical romance": {
+      "tags": [
+        "rock",
+        "alternative",
+        "punk rock",
+        "emo",
+        "punk"
+      ]
+    },
+    "martin solveig": {
+      "tags": [
+        "house",
+        "electronic",
+        "dance",
+        "french",
+        "club"
+      ]
+    },
+    "billy joel": {
+      "tags": [
+        "classic rock",
+        "singer-songwriter",
+        "rock",
+        "pop",
+        "piano"
+      ]
+    },
+    "tantrum desire": {
+      "tags": [
+        "drum and bass",
+        "dnb",
+        "clownstep",
+        "dubstep",
+        "drum n bass"
+      ]
+    },
+    "rough edit": {
+      "tags": [
+        "dubstep"
+      ]
+    },
+    "the burbs": {
+      "tags": [
+        "drum and bass",
+        "liquid funk",
+        "electronic",
+        "drum n bass",
+        "liquid"
+      ]
+    },
+    "eveson": {
+      "tags": [
+        "drum and bass",
+        "liquid funk",
+        "dnb",
+        "soulful drum and bass",
+        "drum n bass"
+      ]
+    },
+    "the qemists": {
+      "tags": [
+        "drum and bass",
+        "electronic",
+        "ninja tune",
+        "drum n bass",
+        "dnb"
+      ]
+    },
+    "interlope": {
+      "tags": [
+        "drum and bass",
+        "breakbeat",
+        "dub",
+        "french",
+        "electro"
+      ]
+    },
+    "dess": {
+      "tags": [
+        "drum and bass",
+        "jump up",
+        "dnb",
+        "drum'n'bass",
+        "clownstep"
+      ]
+    },
+    "david bowie": {
+      "tags": [
+        "glam rock",
+        "rock",
+        "classic rock",
+        "alternative",
+        "british"
+      ]
+    },
+    "free": {
+      "tags": [
+        "classic rock",
+        "blues rock",
+        "rock",
+        "hard rock",
+        "british"
+      ]
+    },
+    "ac slater": {
+      "tags": [
+        "dubstep",
+        "electro",
+        "house",
+        "electronic",
+        "fidget house"
+      ]
+    },
+    "skool of thought": {
+      "tags": [
+        "breaks",
+        "uk",
+        "breakbeat",
+        "new school breaks",
+        "nu skool breaks"
+      ]
+    },
+    "waka flocka flame": {
+      "tags": [
+        "hip-hop",
+        "rap",
+        "dirty south",
+        "trap",
+        "hip hop"
+      ]
+    },
+    "eurythmics": {
+      "tags": [
+        "new wave",
+        "pop",
+        "female vocalists",
+        "synth pop",
+        "synthpop"
+      ]
+    },
+    "tony anthem & axl ender": {
+      "tags": [
+        "dubstep",
+        "darkstep",
+        "electronic",
+        "all",
+        "filthstep"
+      ]
+    },
+    "dubba jonny": {
+      "tags": [
+        "dubstep",
+        "electronic",
+        "drum and bass",
+        "filthstep",
+        "rozpierdol"
+      ]
+    },
+    "kelly dean": {
+      "tags": [
+        "dubstep",
+        "electronic",
+        "all",
+        "smog",
+        "steady"
+      ]
+    },
+    "datsik": {
+      "tags": [
+        "dubstep",
+        "filthstep",
+        "electronic",
+        "bass",
+        "heavy"
+      ]
+    },
+    "don diablo ft. dragonette": {
+      "tags": [
+        "dubstep",
+        "electropop",
+        "so you think you can dance",
+        "electronic"
+      ]
+    },
+    "status quo": {
+      "tags": [
+        "classic rock",
+        "rock",
+        "hard rock",
+        "british",
+        "boogie rock"
+      ]
+    },
+    "angels & airwaves": {
+      "tags": [
+        "alternative rock",
+        "alternative",
+        "rock",
+        "punk rock",
+        "space rock"
+      ]
+    },
+    "bowling for soup": {
+      "tags": [
+        "pop punk",
+        "punk rock",
+        "punk",
+        "rock",
+        "alternative"
+      ]
+    },
+    "hoobastank": {
+      "tags": [
+        "alternative rock",
+        "rock",
+        "alternative",
+        "punk rock",
+        "punk"
+      ]
+    },
+    "r.e.m.": {
+      "tags": [
+        "rock",
+        "alternative rock",
+        "alternative",
+        "indie",
+        "pop"
+      ]
+    },
+    "3 doors down": {
+      "tags": [
+        "alternative rock",
+        "rock",
+        "alternative",
+        "hard rock",
+        "3 doors down"
+      ]
+    },
+    "cage the elephant": {
+      "tags": [
+        "indie rock",
+        "alternative",
+        "rock",
+        "indie",
+        "punk rock"
+      ]
+    },
+    "alien ant farm": {
+      "tags": [
+        "alternative rock",
+        "rock",
+        "alternative",
+        "punk rock",
+        "punk"
+      ]
+    },
+    "hole": {
+      "tags": [
+        "grunge",
+        "female vocalists",
+        "alternative rock",
+        "rock",
+        "alternative"
+      ]
+    },
+    "lostprophets": {
+      "tags": [
+        "alternative rock",
+        "rock",
+        "alternative",
+        "emo",
+        "metal"
+      ]
+    },
+    "marianne faithfull": {
+      "tags": [
+        "female vocalists",
+        "singer-songwriter",
+        "rock",
+        "british",
+        "classic rock"
+      ]
+    },
+    "fm static": {
+      "tags": [
+        "pop punk",
+        "rock",
+        "christian rock",
+        "punk rock",
+        "christian"
+      ]
+    },
+    "goldfinger": {
+      "tags": [
+        "punk rock",
+        "punk",
+        "ska punk",
+        "ska",
+        "rock"
+      ]
+    },
+    "the cure": {
+      "tags": [
+        "post-punk",
+        "new wave",
+        "alternative",
+        "rock",
+        "gothic rock"
+      ]
+    },
+    "all time low": {
+      "tags": [
+        "pop punk",
+        "powerpop",
+        "rock",
+        "punk",
+        "emo"
+      ]
+    },
+    "faith no more": {
+      "tags": [
+        "alternative rock",
+        "rock",
+        "alternative",
+        "metal",
+        "alternative metal"
+      ]
+    },
+    "ben harper": {
+      "tags": [
+        "singer-songwriter",
+        "rock",
+        "acoustic",
+        "folk",
+        "alternative"
+      ]
+    },
+    "the kooks": {
+      "tags": [
+        "indie",
+        "indie rock",
+        "british",
+        "britpop",
+        "alternative"
+      ]
+    },
+    "skillet": {
+      "tags": [
+        "alternative rock",
+        "christian rock",
+        "rock",
+        "alternative",
+        "christian"
+      ]
+    },
+    "rooney": {
+      "tags": [
+        "indie",
+        "indie rock",
+        "rock",
+        "alternative",
+        "indie pop"
+      ]
+    },
+    "nelly furtado": {
+      "tags": [
+        "pop",
+        "female vocalists",
+        "folk",
+        "canadian",
+        "singer-songwriter"
+      ]
+    },
+    "augustana": {
+      "tags": [
+        "piano rock",
+        "alternative",
+        "indie",
+        "alternative rock",
+        "rock"
+      ]
+    },
+    "colbie caillat": {
+      "tags": [
+        "pop",
+        "female vocalists",
+        "acoustic",
+        "singer-songwriter",
+        "indie"
+      ]
+    },
+    "the bravery": {
+      "tags": [
+        "indie rock",
+        "indie",
+        "rock",
+        "alternative",
+        "alternative rock"
+      ]
+    },
+    "the living end": {
+      "tags": [
+        "punk rock",
+        "punk",
+        "rockabilly",
+        "australian",
+        "rock"
+      ]
+    },
+    "flogging molly": {
+      "tags": [
+        "irish",
+        "punk",
+        "folk",
+        "punk rock",
+        "celtic punk"
+      ]
+    },
+    "michelle branch": {
+      "tags": [
+        "pop",
+        "female vocalists",
+        "pop rock",
+        "singer-songwriter",
+        "rock"
+      ]
+    },
+    "tegan and sara": {
+      "tags": [
+        "indie",
+        "female vocalists",
+        "indie pop",
+        "canadian",
+        "alternative"
+      ]
+    },
+    "spazboy": {
+      "tags": [
+        "punk rock",
+        "punk",
+        "melodic",
+        "pop punk",
+        "pop-punk"
+      ]
+    },
+    "pearl jam": {
+      "tags": [
+        "grunge",
+        "rock",
+        "alternative rock",
+        "alternative",
+        "hard rock"
+      ]
+    },
+    "dishwalla": {
+      "tags": [
+        "alternative rock",
+        "rock",
+        "alternative",
+        "indie",
+        "post-grunge"
+      ]
+    },
+    "gorillaz": {
+      "tags": [
+        "electronic",
+        "alternative",
+        "hip-hop",
+        "rock",
+        "indie"
+      ]
+    },
+    "patrick wolf": {
+      "tags": [
+        "indie",
+        "electronic",
+        "singer-songwriter",
+        "folk",
+        "alternative"
+      ]
+    },
+    "12 stones": {
+      "tags": [
+        "alternative rock",
+        "rock",
+        "hard rock",
+        "christian rock",
+        "alternative"
+      ]
+    },
+    "crowded house": {
+      "tags": [
+        "rock",
+        "pop",
+        "australian",
+        "new zealand",
+        "pop rock"
+      ]
+    },
+    "crossfade": {
+      "tags": [
+        "alternative rock",
+        "rock",
+        "post-grunge",
+        "hard rock",
+        "alternative"
+      ]
+    },
+    "british sea power": {
+      "tags": [
+        "indie rock",
+        "indie",
+        "british",
+        "alternative",
+        "rock"
+      ]
+    },
+    "neverstore": {
+      "tags": [
+        "pop punk",
+        "punk rock",
+        "swedish",
+        "rock",
+        "punk"
+      ]
+    },
+    "fastball": {
+      "tags": [
+        "rock",
+        "alternative",
+        "alternative rock",
+        "pop",
+        "pop rock"
+      ]
+    },
+    "the national": {
+      "tags": [
+        "indie rock",
+        "indie",
+        "alternative",
+        "alternative rock",
+        "rock"
+      ]
+    },
+    "new found glory": {
+      "tags": [
+        "pop punk",
+        "punk rock",
+        "punk",
+        "rock",
+        "emo"
+      ]
+    },
+    "macaco": {
+      "tags": [
+        "spanish",
+        "fusion",
+        "latin",
+        "world",
+        "mestizo"
+      ]
+    },
+    "primal scream": {
+      "tags": [
+        "rock",
+        "electronic",
+        "indie",
+        "alternative",
+        "britpop"
+      ]
+    },
+    "tenacious d": {
+      "tags": [
+        "rock",
+        "comedy",
+        "hard rock",
+        "alternative rock",
+        "alternative"
+      ]
+    },
+    "three days grace": {
+      "tags": [
+        "alternative rock",
+        "rock",
+        "hard rock",
+        "alternative",
+        "metal"
+      ]
+    },
+    "the enemy": {
+      "tags": [
+        "indie rock",
+        "indie",
+        "british",
+        "rock",
+        "alternative"
+      ]
+    },
+    "portishead": {
+      "tags": [
+        "trip-hop",
+        "electronic",
+        "female vocalists",
+        "chillout",
+        "trip hop"
+      ]
+    },
+    "howie day": {
+      "tags": [
+        "singer-songwriter",
+        "acoustic",
+        "rock",
+        "alternative",
+        "pop"
+      ]
+    },
+    "nickelback": {
+      "tags": [
+        "rock",
+        "alternative rock",
+        "hard rock",
+        "alternative",
+        "canadian"
+      ]
+    },
+    "white lies": {
+      "tags": [
+        "indie rock",
+        "post-punk",
+        "british",
+        "indie",
+        "alternative"
+      ]
+    },
+    "semisonic": {
+      "tags": [
+        "alternative rock",
+        "rock",
+        "alternative",
+        "indie",
+        "power pop"
+      ]
+    },
+    "the strokes": {
+      "tags": [
+        "indie rock",
+        "indie",
+        "rock",
+        "alternative",
+        "alternative rock"
+      ]
+    },
+    "roy powell": {
+      "tags": [
+        "jazz",
+        "piano",
+        "jazz piano",
+        "roy powell",
+        "live at lebowski"
+      ]
+    },
+    "linkin park": {
+      "tags": [
+        "nu metal",
+        "rock",
+        "alternative rock",
+        "alternative",
+        "metal"
+      ]
+    },
+    "soundgarden": {
+      "tags": [
+        "grunge",
+        "alternative rock",
+        "rock",
+        "hard rock",
+        "alternative"
+      ]
+    },
+    "mando diao": {
+      "tags": [
+        "indie",
+        "indie rock",
+        "rock",
+        "swedish",
+        "alternative"
+      ]
+    },
+    "johnny cash": {
+      "tags": [
+        "country",
+        "folk",
+        "singer-songwriter",
+        "classic rock",
+        "rock"
+      ]
+    },
+    "sidney samson": {
+      "tags": [
+        "house",
+        "electro",
+        "dance",
+        "techno",
+        "electro-house"
+      ]
+    },
+    "kotchy": {
+      "tags": [
+        "electronic",
+        "abstract hip-hop",
+        "instrumental hip-hop",
+        "glitch",
+        "glitch-hop"
+      ]
+    },
+    "damien rice": {
+      "tags": [
+        "singer-songwriter",
+        "acoustic",
+        "folk",
+        "indie",
+        "irish"
+      ]
+    },
+    "trapt": {
+      "tags": [
+        "alternative rock",
+        "rock",
+        "post-grunge",
+        "hard rock",
+        "alternative"
+      ]
+    },
+    "evanescence": {
+      "tags": [
+        "gothic rock",
+        "rock",
+        "female vocalists",
+        "alternative",
+        "gothic"
+      ]
+    },
+    "enya": {
+      "tags": [
+        "new age",
+        "celtic",
+        "ambient",
+        "female vocalists",
+        "irish"
+      ]
+    },
+    "daniel powter": {
+      "tags": [
+        "pop",
+        "singer-songwriter",
+        "alternative",
+        "canadian",
+        "rock"
+      ]
+    },
+    "supergrass": {
+      "tags": [
+        "britpop",
+        "indie",
+        "british",
+        "rock",
+        "alternative"
+      ]
+    },
+    "manic street preachers": {
+      "tags": [
+        "rock",
+        "britpop",
+        "alternative rock",
+        "indie",
+        "alternative"
+      ]
+    },
+    "36 crazyfists": {
+      "tags": [
+        "metalcore",
+        "nu metal",
+        "hardcore",
+        "metal",
+        "screamo"
+      ]
+    },
+    "blur": {
+      "tags": [
+        "britpop",
+        "rock",
+        "indie",
+        "british",
+        "alternative"
+      ]
+    },
+    "andrew w.k.": {
+      "tags": [
+        "hard rock",
+        "rock",
+        "party metal",
+        "party",
+        "metal"
+      ]
+    },
+    "kaizers orchestra": {
+      "tags": [
+        "norwegian",
+        "alternative rock",
+        "rock",
+        "alternative",
+        "indie"
+      ]
+    },
+    "lazlo bane": {
+      "tags": [
+        "indie",
+        "rock",
+        "alternative",
+        "scrubs",
+        "soundtrack"
+      ]
+    },
+    "live": {
+      "tags": [
+        "alternative rock",
+        "rock",
+        "alternative",
+        "grunge",
+        "post-grunge"
+      ]
+    },
+    "kutless": {
+      "tags": [
+        "christian rock",
+        "christian",
+        "rock",
+        "alternative",
+        "hard rock"
+      ]
+    },
+    "the shins": {
+      "tags": [
+        "indie",
+        "indie rock",
+        "indie pop",
+        "alternative",
+        "rock"
+      ]
+    },
+    "the magic numbers": {
+      "tags": [
+        "indie",
+        "indie pop",
+        "indie rock",
+        "alternative",
+        "rock"
+      ]
+    },
+    "the smashing pumpkins": {
+      "tags": [
+        "alternative rock",
+        "grunge",
+        "alternative",
+        "rock",
+        "american"
+      ]
+    },
+    "markus schulz": {
+      "tags": [
+        "trance",
+        "progressive trance",
+        "electronic",
+        "vocal trance",
+        "dance"
+      ]
+    },
+    "smoker's red theory": {
+      "tags": []
+    },
+    "soundmachine": {
+      "tags": [
+        "queen",
+        "alternative rock",
+        "rock",
+        "grunge",
+        "alternative metal"
+      ]
+    },
+    "confide": {
+      "tags": [
+        "post-hardcore",
+        "metalcore",
+        "christian",
+        "screamo",
+        "deathcore"
+      ]
+    },
+    "green envy": {
+      "tags": [
+        "a cappella",
+        "college"
+      ]
+    },
+    "melissa ferrick": {
+      "tags": [
+        "female vocalists",
+        "singer-songwriter",
+        "folk",
+        "folk rock",
+        "acoustic"
+      ]
+    },
+    "the section quartet": {
+      "tags": [
+        "instrumental",
+        "classical",
+        "covers",
+        "orchestral",
+        "alternative"
+      ]
+    },
+    "jason baker": {
+      "tags": []
+    },
+    "the new standards": {
+      "tags": [
+        "indie",
+        "pop",
+        "minnesota",
+        "chillout",
+        "cover"
+      ]
+    },
+    "streetlight manifesto": {
+      "tags": [
+        "ska",
+        "ska punk",
+        "punk",
+        "skacore",
+        "ska-punk"
+      ]
+    },
+    "justin purtill": {
+      "tags": [
+        "jazz",
+        "singer",
+        "songwriter"
+      ]
+    },
+    "the red jumpsuit apparatus": {
+      "tags": [
+        "alternative",
+        "rock",
+        "pop punk",
+        "emo",
+        "screamo"
+      ]
+    },
+    "the fratellis": {
+      "tags": [
+        "indie rock",
+        "indie",
+        "british",
+        "rock",
+        "alternative"
+      ]
+    },
+    "finger eleven": {
+      "tags": [
+        "alternative rock",
+        "rock",
+        "hard rock",
+        "alternative",
+        "canadian"
+      ]
+    },
+    "kings of convenience": {
+      "tags": [
+        "acoustic",
+        "indie",
+        "norwegian",
+        "indie pop",
+        "mellow"
+      ]
+    },
+    "anberlin": {
+      "tags": [
+        "alternative rock",
+        "rock",
+        "alternative",
+        "christian rock",
+        "emo"
+      ]
+    },
+    "nirvana": {
+      "tags": [
+        "grunge",
+        "rock",
+        "alternative rock",
+        "alternative",
+        "american"
+      ]
+    },
+    "no doubt": {
+      "tags": [
+        "rock",
+        "ska",
+        "pop",
+        "alternative",
+        "female vocalists"
+      ]
+    },
+    "cake": {
+      "tags": [
+        "alternative",
+        "rock",
+        "alternative rock",
+        "indie",
+        "indie rock"
+      ]
+    },
+    "p.o.d.": {
+      "tags": [
+        "nu metal",
+        "rapcore",
+        "alternative",
+        "rock",
+        "metal"
+      ]
+    },
+    "timo räisänen": {
+      "tags": [
+        "swedish",
+        "indie",
+        "pop",
+        "indie rock",
+        "indie pop"
+      ]
+    },
+    "counting crows": {
+      "tags": [
+        "rock",
+        "alternative rock",
+        "alternative",
+        "pop",
+        "american"
+      ]
+    },
+    "the verve": {
+      "tags": [
+        "britpop",
+        "rock",
+        "alternative",
+        "british",
+        "indie"
+      ]
+    },
+    "30 seconds to mars": {
+      "tags": [
+        "alternative rock",
+        "rock",
+        "alternative",
+        "indie",
+        "emo"
+      ]
+    },
+    "pj harvey": {
+      "tags": [
+        "female vocalists",
+        "alternative",
+        "singer-songwriter",
+        "rock",
+        "indie"
+      ]
+    },
+    "the killers": {
+      "tags": [
+        "indie",
+        "indie rock",
+        "rock",
+        "alternative",
+        "alternative rock"
+      ]
+    },
+    "the used": {
+      "tags": [
+        "emo",
+        "screamo",
+        "alternative",
+        "rock",
+        "punk"
+      ]
+    },
+    "mindless self indulgence": {
+      "tags": [
+        "industrial",
+        "industrial jungle pussy punk",
+        "electronic",
+        "punk",
+        "alternative"
+      ]
+    },
+    "the calling": {
+      "tags": [
+        "rock",
+        "alternative rock",
+        "pop rock",
+        "alternative",
+        "pop"
+      ]
+    },
+    "chevelle": {
+      "tags": [
+        "alternative rock",
+        "alternative metal",
+        "rock",
+        "hard rock",
+        "alternative"
+      ]
+    },
+    "the raconteurs": {
+      "tags": [
+        "rock",
+        "alternative rock",
+        "indie rock",
+        "alternative",
+        "indie"
+      ]
+    },
+    "brand new": {
+      "tags": [
+        "emo",
+        "alternative",
+        "rock",
+        "indie rock",
+        "indie"
+      ]
+    },
+    "david gray": {
+      "tags": [
+        "singer-songwriter",
+        "acoustic",
+        "indie",
+        "alternative",
+        "rock"
+      ]
+    },
+    "the coral": {
+      "tags": [
+        "indie",
+        "indie rock",
+        "british",
+        "britpop",
+        "rock"
+      ]
+    },
+    "paloalto": {
+      "tags": [
+        "rock",
+        "alternative rock",
+        "alternative",
+        "post-grunge",
+        "korean"
+      ]
+    },
+    "we the kings": {
+      "tags": [
+        "pop punk",
+        "powerpop",
+        "pop rock",
+        "alternative",
+        "power pop"
+      ]
+    },
+    "the whitest boy alive": {
+      "tags": [
+        "indie",
+        "electronic",
+        "indie pop",
+        "norwegian",
+        "electronica"
+      ]
+    },
+    "donkeyboy": {
+      "tags": [
+        "norwegian",
+        "pop",
+        "indie",
+        "indie pop",
+        "new wave"
+      ]
+    },
+    "massive attack": {
+      "tags": [
+        "trip-hop",
+        "electronic",
+        "chillout",
+        "downtempo",
+        "electronica"
+      ]
+    },
+    "unwritten law": {
+      "tags": [
+        "punk rock",
+        "rock",
+        "alternative rock",
+        "alternative",
+        "punk"
+      ]
+    },
+    "taking back sunday": {
+      "tags": [
+        "emo",
+        "alternative",
+        "rock",
+        "punk",
+        "indie"
+      ]
+    },
+    "binary": {
+      "tags": [
+        "screamo",
+        "experimental",
+        "emoviolence",
+        "electronic",
+        "emo violence"
+      ]
+    },
+    "oh shit!": {
+      "tags": [
+        "electronic",
+        "electro",
+        "deep house"
+      ]
+    },
+    "virus syndicate": {
+      "tags": [
+        "grime",
+        "dubstep",
+        "hip-hop",
+        "rap",
+        "planet mu"
+      ]
+    },
+    "will dragen": {
+      "tags": [
+        "house",
+        "electronic",
+        "dance",
+        "finnish",
+        "finland"
+      ]
+    },
+    "amadeus": {
+      "tags": [
+        "visual kei",
+        "japanese",
+        "j-rock",
+        "gothic",
+        "jungle"
+      ]
+    },
+    "diplo feat. lil jon": {
+      "tags": [
+        "dubstep",
+        "electronic",
+        "bass",
+        "grime",
+        "beat"
+      ]
+    },
+    "electric six": {
+      "tags": [
+        "rock",
+        "alternative",
+        "electronic",
+        "indie",
+        "disco"
+      ]
+    },
+    "maria mena": {
+      "tags": [
+        "female vocalists",
+        "pop",
+        "singer-songwriter",
+        "norwegian",
+        "rock"
+      ]
+    },
+    "eric hutchinson": {
+      "tags": [
+        "singer-songwriter",
+        "acoustic",
+        "indie",
+        "pop",
+        "catchy"
+      ]
+    },
+    "matt nathanson": {
+      "tags": [
+        "singer-songwriter",
+        "acoustic",
+        "indie",
+        "acoustic rock",
+        "rock"
+      ]
+    },
+    "the wannadies": {
+      "tags": [
+        "swedish",
+        "indie",
+        "pop",
+        "rock",
+        "alternative"
+      ]
+    },
+    "blue foundation": {
+      "tags": [
+        "trip-hop",
+        "electronic",
+        "chillout",
+        "ambient",
+        "danish"
+      ]
+    },
+    "a perfect circle": {
+      "tags": [
+        "alternative rock",
+        "progressive rock",
+        "alternative",
+        "rock",
+        "metal"
+      ]
+    },
+    "the who": {
+      "tags": [
+        "classic rock",
+        "rock",
+        "british",
+        "hard rock",
+        "mod"
+      ]
+    },
+    "butch walker": {
+      "tags": [
+        "rock",
+        "alternative",
+        "singer-songwriter",
+        "indie",
+        "alternative rock"
+      ]
+    },
+    "maxïmo park": {
+      "tags": [
+        "indie rock",
+        "indie",
+        "british",
+        "alternative",
+        "rock"
+      ]
+    },
+    "silverstein": {
+      "tags": [
+        "post-hardcore",
+        "screamo",
+        "emo",
+        "emocore",
+        "hardcore"
+      ]
+    },
+    "anna nalick": {
+      "tags": [
+        "female vocalists",
+        "singer-songwriter",
+        "pop",
+        "indie",
+        "alternative"
+      ]
+    },
+    "jimmy eat world": {
+      "tags": [
+        "alternative rock",
+        "rock",
+        "alternative",
+        "emo",
+        "indie"
+      ]
+    },
+    "garbage": {
+      "tags": [
+        "rock",
+        "alternative",
+        "alternative rock",
+        "female vocalists",
+        "indie"
+      ]
+    },
+    "smash mouth": {
+      "tags": [
+        "rock",
+        "alternative rock",
+        "alternative",
+        "ska",
+        "pop"
+      ]
+    },
+    "goo goo dolls": {
+      "tags": [
+        "rock",
+        "alternative rock",
+        "alternative",
+        "pop",
+        "pop rock"
+      ]
+    },
+    "new radicals": {
+      "tags": [
+        "alternative",
+        "rock",
+        "alternative rock",
+        "pop",
+        "american"
+      ]
+    },
+    "the von bondies": {
+      "tags": [
+        "garage rock",
+        "indie rock",
+        "indie",
+        "rock",
+        "alternative"
+      ]
+    },
+    "james morrison": {
+      "tags": [
+        "singer-songwriter",
+        "pop",
+        "british",
+        "soul",
+        "acoustic"
+      ]
+    },
+    "our lady peace": {
+      "tags": [
+        "alternative rock",
+        "rock",
+        "canadian",
+        "alternative",
+        "post-grunge"
+      ]
+    },
+    "ratatat": {
+      "tags": [
+        "electronic",
+        "instrumental",
+        "indie",
+        "alternative",
+        "electronica"
+      ]
+    },
+    "o.a.r.": {
+      "tags": [
+        "rock",
+        "alternative",
+        "jam",
+        "jam band",
+        "chill"
+      ]
+    },
+    "deftones": {
+      "tags": [
+        "nu metal",
+        "alternative",
+        "metal",
+        "alternative rock",
+        "alternative metal"
+      ]
+    },
+    "the offspring": {
+      "tags": [
+        "punk rock",
+        "punk",
+        "rock",
+        "alternative rock",
+        "alternative"
+      ]
+    },
+    "liquido": {
+      "tags": [
+        "rock",
+        "alternative rock",
+        "alternative",
+        "german",
+        "pop"
+      ]
+    },
+    "everclear": {
+      "tags": [
+        "alternative rock",
+        "rock",
+        "alternative",
+        "grunge",
+        "post-grunge"
+      ]
+    },
+    "box car racer": {
+      "tags": [
+        "punk rock",
+        "pop punk",
+        "punk",
+        "rock",
+        "emo"
+      ]
+    },
+    "tv on the radio": {
+      "tags": [
+        "indie",
+        "experimental",
+        "indie rock",
+        "alternative",
+        "rock"
+      ]
+    },
+    "the sounds": {
+      "tags": [
+        "indie",
+        "swedish",
+        "indie rock",
+        "female vocalists",
+        "rock"
+      ]
+    },
+    "therapy?": {
+      "tags": [
+        "alternative rock",
+        "rock",
+        "alternative",
+        "hard rock",
+        "metal"
+      ]
+    },
+    "busted": {
+      "tags": [
+        "pop rock",
+        "pop",
+        "british",
+        "pop punk",
+        "rock"
+      ]
+    },
+    "stone sour": {
+      "tags": [
+        "hard rock",
+        "alternative metal",
+        "metal",
+        "nu metal",
+        "rock"
+      ]
+    },
+    "underoath": {
+      "tags": [
+        "post-hardcore",
+        "metalcore",
+        "screamo",
+        "hardcore",
+        "christian"
+      ]
+    },
+    "fuel": {
+      "tags": [
+        "alternative rock",
+        "post-grunge",
+        "rock",
+        "hard rock",
+        "alternative"
+      ]
+    },
+    "fito y fitipaldis": {
+      "tags": [
+        "rock",
+        "blues",
+        "spanish rock",
+        "blues rock",
+        "rock español"
+      ]
+    },
+    "tyler ward": {
+      "tags": [
+        "cover",
+        "singer-songwriter",
+        "pop",
+        "acoustic",
+        "youtube"
+      ]
+    },
+    "john mayer": {
+      "tags": [
+        "singer-songwriter",
+        "acoustic",
+        "rock",
+        "pop",
+        "acoustic rock"
+      ]
+    },
+    "reef": {
+      "tags": [
+        "rock",
+        "indie",
+        "alternative",
+        "britpop",
+        "british"
+      ]
+    },
+    "ocean colour scene": {
+      "tags": [
+        "britpop",
+        "indie",
+        "rock",
+        "british",
+        "indie rock"
+      ]
+    },
+    "the view": {
+      "tags": [
+        "indie rock",
+        "indie",
+        "british",
+        "scottish",
+        "rock"
+      ]
+    },
+    "staind": {
+      "tags": [
+        "alternative rock",
+        "rock",
+        "alternative",
+        "hard rock",
+        "metal"
+      ]
+    },
+    "atb": {
+      "tags": [
+        "trance",
+        "electronic",
+        "dance",
+        "vocal trance",
+        "techno"
+      ]
+    },
+    "pulp": {
+      "tags": [
+        "britpop",
+        "indie",
+        "british",
+        "alternative",
+        "rock"
+      ]
+    },
+    "natalie imbruglia": {
+      "tags": [
+        "pop",
+        "female vocalists",
+        "australian",
+        "singer-songwriter",
+        "rock"
+      ]
+    },
+    "pain": {
+      "tags": [
+        "industrial metal",
+        "industrial",
+        "metal",
+        "swedish",
+        "alternative"
+      ]
+    },
+    "james blunt": {
+      "tags": [
+        "pop",
+        "singer-songwriter",
+        "acoustic",
+        "indie",
+        "rock"
+      ]
+    },
+    "seigmen": {
+      "tags": [
+        "alternative rock",
+        "norwegian",
+        "rock",
+        "gothic rock",
+        "gothic"
+      ]
+    },
+    "melody club": {
+      "tags": [
+        "swedish",
+        "synthpop",
+        "pop",
+        "electronic",
+        "glam rock"
+      ]
+    },
+    "robbie williams": {
+      "tags": [
+        "pop",
+        "britpop",
+        "british",
+        "rock",
+        "male vocalists"
+      ]
+    },
+    "hinder": {
+      "tags": [
+        "rock",
+        "alternative rock",
+        "post-grunge",
+        "hard rock",
+        "alternative"
+      ]
+    },
+    "eagle-eye cherry": {
+      "tags": [
+        "rock",
+        "pop",
+        "alternative",
+        "singer-songwriter",
+        "swedish"
+      ]
+    },
+    "boysetsfire": {
+      "tags": [
+        "post-hardcore",
+        "hardcore",
+        "emocore",
+        "rock",
+        "emo"
+      ]
+    },
+    "bic runga": {
+      "tags": [
+        "female vocalists",
+        "new zealand",
+        "singer-songwriter",
+        "pop",
+        "indie"
+      ]
+    },
+    "vanessa carlton": {
+      "tags": [
+        "pop",
+        "female vocalists",
+        "piano",
+        "singer-songwriter",
+        "rock"
+      ]
+    },
+    "antony and the johnsons": {
+      "tags": [
+        "singer-songwriter",
+        "chamber pop",
+        "indie",
+        "alternative",
+        "folk"
+      ]
+    },
+    "red hot chili peppers": {
+      "tags": [
+        "rock",
+        "alternative rock",
+        "funk rock",
+        "alternative",
+        "funk"
+      ]
+    },
+    "lifehouse": {
+      "tags": [
+        "rock",
+        "alternative rock",
+        "alternative",
+        "indie",
+        "pop"
+      ]
+    },
+    "tom levin": {
+      "tags": [
+        "swedish",
+        "americana",
+        "singer-songwriter"
+      ]
+    },
+    "the honorary title": {
+      "tags": [
+        "indie rock",
+        "indie",
+        "alternative",
+        "rock",
+        "emo"
+      ]
+    },
+    "josé gonzález": {
+      "tags": [
+        "acoustic",
+        "singer-songwriter",
+        "folk",
+        "indie",
+        "swedish"
+      ]
+    },
+    "tricky": {
+      "tags": [
+        "trip-hop",
+        "electronic",
+        "downtempo",
+        "trip hop",
+        "electronica"
+      ]
+    },
+    "oh laura": {
+      "tags": [
+        "female vocalists",
+        "swedish",
+        "indie",
+        "indie rock",
+        "singer-songwriter"
+      ]
+    },
+    "revis": {
+      "tags": [
+        "alternative rock",
+        "post-grunge",
+        "rock",
+        "alternative",
+        "modern rock"
+      ]
+    },
+    "feist": {
+      "tags": [
+        "female vocalists",
+        "indie",
+        "singer-songwriter",
+        "canadian",
+        "indie pop"
+      ]
+    },
+    "swedish house mafia": {
+      "tags": [
+        "house",
+        "electronic",
+        "dance",
+        "electro house",
+        "electro"
+      ]
+    },
+    "third eye blind": {
+      "tags": [
+        "alternative rock",
+        "rock",
+        "alternative",
+        "pop",
+        "post-grunge"
+      ]
+    },
+    "moby": {
+      "tags": [
+        "electronic",
+        "ambient",
+        "chillout",
+        "alternative",
+        "electronica"
+      ]
+    },
+    "barenaked ladies": {
+      "tags": [
+        "rock",
+        "alternative",
+        "canadian",
+        "alternative rock",
+        "pop"
+      ]
+    },
+    "pixies": {
+      "tags": [
+        "alternative rock",
+        "alternative",
+        "indie",
+        "indie rock",
+        "rock"
+      ]
+    },
+    "sublime": {
+      "tags": [
+        "ska",
+        "reggae",
+        "punk",
+        "alternative",
+        "rock"
+      ]
+    },
+    "disbreakz": {
+      "tags": [
+        "breakcore",
+        "mash up",
+        "jungle",
+        "breakpop",
+        "mashup"
+      ]
+    },
+    "dizplay": {
+      "tags": [
+        "drum and bass",
+        "neurofunk",
+        "techstep",
+        "drum n bass",
+        "electronic"
+      ]
+    },
+    "husky rescue": {
+      "tags": [
+        "downtempo",
+        "chillout",
+        "electronic",
+        "indie",
+        "finnish"
+      ]
+    },
+    "mgmt": {
+      "tags": [
+        "electronic",
+        "indie",
+        "psychedelic",
+        "alternative",
+        "indie pop"
+      ]
+    },
+    "huub hangop": {
+      "tags": [
+        "nederlandstalig",
+        "dutch",
+        "netherlands"
+      ]
+    },
+    "bodylotion": {
+      "tags": [
+        "gabber",
+        "hardcore techno",
+        "hardcore",
+        "netherlands",
+        "dutch"
+      ]
+    },
+    "lustra": {
+      "tags": [
+        "punk rock",
+        "pop punk",
+        "rock",
+        "punk",
+        "alternative"
+      ]
+    },
+    "dj maurice ft. huub hangop & gregor": {
+      "tags": []
+    },
+    "party animals": {
+      "tags": [
+        "happy hardcore",
+        "all",
+        "gabber",
+        "hardcore",
+        "electronic"
+      ]
+    },
+    "jan wayne": {
+      "tags": [
+        "trance",
+        "dance",
+        "techno",
+        "electronic",
+        "vocal trance"
+      ]
+    },
+    "diddy - dirty money": {
+      "tags": [
+        "hip-hop",
+        "rnb",
+        "rap",
+        "pop",
+        "hip hop"
+      ]
+    },
+    "the libertines": {
+      "tags": [
+        "indie rock",
+        "british",
+        "indie",
+        "rock",
+        "alternative"
+      ]
+    },
+    "sia": {
+      "tags": [
+        "female vocalists",
+        "indie",
+        "chillout",
+        "trip-hop",
+        "downtempo"
+      ]
+    },
+    "amaral": {
+      "tags": [
+        "spanish",
+        "pop",
+        "female vocalists",
+        "spanish pop",
+        "soft rock"
+      ]
+    },
+    "saving abel": {
+      "tags": [
+        "alternative rock",
+        "rock",
+        "post-grunge",
+        "hard rock",
+        "alternative"
+      ]
+    },
+    "dizzee rascal": {
+      "tags": [
+        "grime",
+        "hip-hop",
+        "rap",
+        "british",
+        "hip hop"
+      ]
+    },
+    "bruno mars": {
+      "tags": [
+        "pop",
+        "rnb",
+        "male vocalists",
+        "r&b",
+        "slow jams"
+      ]
+    },
+    "dj paul elstak": {
+      "tags": [
+        "gabber",
+        "hardcore",
+        "happy hardcore",
+        "hardcore techno",
+        "electronic"
+      ]
+    },
+    "katy perry": {
+      "tags": [
+        "pop",
+        "female vocalists",
+        "pop rock",
+        "indie",
+        "rock"
+      ]
+    },
+    "guns n' roses": {
+      "tags": [
+        "hard rock",
+        "rock",
+        "classic rock",
+        "metal",
+        "heavy metal"
+      ]
+    },
+    "jay-z": {
+      "tags": [
+        "hip-hop",
+        "rap",
+        "hip hop",
+        "east coast rap",
+        "jay-z"
+      ]
+    },
+    "guus meeuwis": {
+      "tags": [
+        "dutch",
+        "pop",
+        "nederpop",
+        "nederlandstalig",
+        "nederlands"
+      ]
+    },
+    "new kids": {
+      "tags": [
+        "happy hardcore",
+        "electronic",
+        "bier",
+        "eurodance",
+        "saufen"
+      ]
+    },
+    "rotterdam termination source": {
+      "tags": [
+        "gabber",
+        "techno",
+        "hardcore",
+        "dutch",
+        "rave"
+      ]
+    },
+    "alexis jordan": {
+      "tags": [
+        "pop",
+        "dance",
+        "rnb",
+        "female vocalist",
+        "female vocalists"
+      ]
+    },
+    "sonicdriver": {
+      "tags": [
+        "gabber",
+        "hardcore",
+        "early hardcore",
+        "happy hardcore"
+      ]
+    },
+    "train": {
+      "tags": [
+        "rock",
+        "alternative rock",
+        "pop",
+        "alternative",
+        "indie"
+      ]
+    },
+    "empire of the sun": {
+      "tags": [
+        "electronic",
+        "synthpop",
+        "australian",
+        "electronica",
+        "synth pop"
+      ]
+    },
+    "mazzy star": {
+      "tags": [
+        "dream pop",
+        "shoegaze",
+        "female vocalists",
+        "indie",
+        "alternative"
+      ]
+    },
+    "autopilot off": {
+      "tags": [
+        "punk rock",
+        "pop punk",
+        "punk",
+        "rock",
+        "alternative"
+      ]
+    },
+    "morrissey": {
+      "tags": [
+        "indie",
+        "british",
+        "alternative",
+        "rock",
+        "alternative rock"
+      ]
+    },
+    "the hush sound": {
+      "tags": [
+        "indie",
+        "piano rock",
+        "female vocalists",
+        "indie rock",
+        "alternative"
+      ]
+    },
+    "lmfao": {
+      "tags": [
+        "electronic",
+        "hip-hop",
+        "electro",
+        "crunk",
+        "hip hop"
+      ]
+    },
+    "dreadzone": {
+      "tags": [
+        "dub",
+        "reggae",
+        "electronic",
+        "electronica",
+        "dance"
+      ]
+    },
+    "the royal scots dragoon guards": {
+      "tags": [
+        "bagpipes",
+        "scottish",
+        "folk",
+        "world",
+        "scotland"
+      ]
+    },
+    "phoenix": {
+      "tags": [
+        "indie",
+        "french",
+        "indie pop",
+        "electronic",
+        "rock"
+      ]
+    },
+    "ryan adams": {
+      "tags": [
+        "singer-songwriter",
+        "alt-country",
+        "folk",
+        "rock",
+        "indie"
+      ]
+    },
+    "carpark north": {
+      "tags": [
+        "danish",
+        "rock",
+        "alternative",
+        "indie rock",
+        "indie"
+      ]
+    },
+    "stone temple pilots": {
+      "tags": [
+        "grunge",
+        "alternative rock",
+        "rock",
+        "alternative",
+        "hard rock"
+      ]
+    },
+    "grand drive": {
+      "tags": [
+        "alt-country",
+        "americana",
+        "alternative",
+        "indie",
+        "try it"
+      ]
+    },
+    "tori amos": {
+      "tags": [
+        "female vocalists",
+        "singer-songwriter",
+        "alternative",
+        "piano",
+        "rock"
+      ]
+    },
+    "the teenagers": {
+      "tags": [
+        "indie",
+        "electronic",
+        "new rave",
+        "french",
+        "indietronica"
+      ]
+    },
+    "spineshank": {
+      "tags": [
+        "nu metal",
+        "industrial metal",
+        "metal",
+        "industrial",
+        "nu-metal"
+      ]
+    },
+    "hard-fi": {
+      "tags": [
+        "indie",
+        "indie rock",
+        "british",
+        "alternative",
+        "rock"
+      ]
+    },
+    "i'm from barcelona": {
+      "tags": [
+        "indie pop",
+        "swedish",
+        "indie",
+        "pop",
+        "twee"
+      ]
+    },
+    "the ting tings": {
+      "tags": [
+        "indie",
+        "electronic",
+        "british",
+        "electropop",
+        "female vocalists"
+      ]
+    },
+    "the cribs": {
+      "tags": [
+        "indie rock",
+        "indie",
+        "british",
+        "alternative",
+        "rock"
+      ]
+    },
+    "bat for lashes": {
+      "tags": [
+        "indie",
+        "female vocalists",
+        "alternative",
+        "folk",
+        "singer-songwriter"
+      ]
+    },
+    "jason mraz": {
+      "tags": [
+        "acoustic",
+        "singer-songwriter",
+        "pop",
+        "alternative",
+        "rock"
+      ]
+    },
+    "wheatus": {
+      "tags": [
+        "alternative rock",
+        "rock",
+        "alternative",
+        "indie",
+        "pop"
+      ]
+    },
+    "suede": {
+      "tags": [
+        "britpop",
+        "british",
+        "indie",
+        "alternative",
+        "rock"
+      ]
+    },
+    "the dandy warhols": {
+      "tags": [
+        "indie",
+        "indie rock",
+        "alternative",
+        "rock",
+        "alternative rock"
+      ]
+    },
+    "gigi d'agostino": {
+      "tags": [
+        "dance",
+        "electronic",
+        "trance",
+        "eurodance",
+        "techno"
+      ]
+    },
+    "black eyed peas": {
+      "tags": [
+        "hip-hop",
+        "pop",
+        "rnb",
+        "rap",
+        "hip hop"
+      ]
+    },
+    "snoop dogg": {
+      "tags": [
+        "hip-hop",
+        "rap",
+        "gangsta rap",
+        "west coast",
+        "hip hop"
+      ]
+    },
+    "gebroeders ko": {
+      "tags": [
+        "dutch",
+        "dance",
+        "nederlandstalig",
+        "fout",
+        "electronica"
+      ]
+    },
+    "vinzzent": {
+      "tags": [
+        "dutch",
+        "nederlandstalig",
+        "nationaal songfestival",
+        "german",
+        "schlager"
+      ]
+    },
+    "david guetta": {
+      "tags": [
+        "house",
+        "dance",
+        "electronic",
+        "club",
+        "techno"
+      ]
+    },
+    "butterfly crash": {
+      "tags": [
+        "dubstep",
+        "drum and bass",
+        "bass",
+        "drumstep",
+        "techno"
+      ]
+    },
+    "marco kanters": {
+      "tags": []
+    },
+    "lawineboys & dj jerome": {
+      "tags": []
+    },
+    "boudewijn de groot": {
+      "tags": [
+        "singer-songwriter",
+        "dutch",
+        "folk",
+        "nederlandstalig",
+        "kleinkunst"
+      ]
+    },
+    "soulwax": {
+      "tags": [
+        "electronic",
+        "alternative",
+        "rock",
+        "indie",
+        "belgium"
+      ]
+    },
+    "danzig": {
+      "tags": [
+        "heavy metal",
+        "hard rock",
+        "metal",
+        "rock",
+        "horror punk"
+      ]
+    },
+    "kid cudi": {
+      "tags": [
+        "hip-hop",
+        "rap",
+        "alternative rap",
+        "hip hop",
+        "house"
+      ]
+    },
+    "golden earring": {
+      "tags": [
+        "classic rock",
+        "rock",
+        "hard rock",
+        "dutch",
+        "progressive rock"
+      ]
+    },
+    "ke$ha": {
+      "tags": [
+        "pop",
+        "dance",
+        "electropop",
+        "female vocalists",
+        "electronic"
+      ]
+    },
+    "hot chip": {
+      "tags": [
+        "electronic",
+        "indie",
+        "electropop",
+        "electronica",
+        "electro"
+      ]
+    },
+    "caesars": {
+      "tags": [
+        "indie",
+        "swedish",
+        "indie rock",
+        "rock",
+        "alternative"
+      ]
+    },
+    "babyshambles": {
+      "tags": [
+        "british",
+        "indie",
+        "indie rock",
+        "rock",
+        "alternative"
+      ]
+    },
+    "lisa gerrard": {
+      "tags": [
+        "ethereal",
+        "ambient",
+        "female vocalists",
+        "new age",
+        "gothic"
+      ]
+    },
+    "james last and his orchestra": {
+      "tags": [
+        "instrumental",
+        "easy listening",
+        "james last",
+        "lounge",
+        "orchestral"
+      ]
+    },
+    "nine days": {
+      "tags": [
+        "alternative rock",
+        "rock",
+        "alternative",
+        "pop rock",
+        "pop"
+      ]
+    },
+    "kt tunstall": {
+      "tags": [
+        "female vocalists",
+        "singer-songwriter",
+        "pop",
+        "indie",
+        "alternative"
+      ]
+    },
+    "bran van 3000": {
+      "tags": [
+        "electronic",
+        "alternative",
+        "canadian",
+        "electronica",
+        "rock"
+      ]
+    },
+    "sr-71": {
+      "tags": [
+        "punk rock",
+        "pop punk",
+        "rock",
+        "alternative",
+        "punk"
+      ]
+    },
+    "midnight oil": {
+      "tags": [
+        "rock",
+        "australian",
+        "alternative",
+        "alternative rock",
+        "political"
+      ]
+    },
+    "keri hilson": {
+      "tags": [
+        "rnb",
+        "pop",
+        "female vocalists",
+        "hip-hop",
+        "r&b"
+      ]
+    },
+    "band zonder banaan": {
+      "tags": [
+        "dutch",
+        "folk",
+        "brabant",
+        "nederlandstalig",
+        "home collection"
+      ]
+    },
+    "guus meeuwis & vagant": {
+      "tags": [
+        "nederlandstalig",
+        "pop",
+        "dutch",
+        "singer-songwriter",
+        "nederpop"
+      ]
+    },
+    "tim schalkx": {
+      "tags": []
+    },
+    "adele": {
+      "tags": [
+        "soul",
+        "female vocalists",
+        "british",
+        "singer-songwriter",
+        "indie"
+      ]
+    },
+    "mc hammer": {
+      "tags": [
+        "hip-hop",
+        "rap",
+        "dance",
+        "hip hop",
+        "american"
+      ]
+    },
+    "bodyrockers": {
+      "tags": [
+        "electronic",
+        "house",
+        "dance",
+        "rock",
+        "electronica"
+      ]
+    },
+    "eminem": {
+      "tags": [
+        "rap",
+        "hip-hop",
+        "hip hop",
+        "eminem",
+        "pop"
+      ]
+    },
+    "django wagner": {
+      "tags": [
+        "carnaval",
+        "nederlands talig",
+        "dutch",
+        "schlager",
+        "gypsy"
+      ]
+    },
+    "the dubliners": {
+      "tags": [
+        "folk",
+        "irish",
+        "irish folk",
+        "celtic",
+        "traditional"
+      ]
+    },
+    "rainbow": {
+      "tags": [
+        "hard rock",
+        "classic rock",
+        "heavy metal",
+        "rock",
+        "metal"
+      ]
+    },
+    "the stranglers": {
+      "tags": [
+        "new wave",
+        "post-punk",
+        "punk",
+        "rock",
+        "british"
+      ]
+    },
+    "thin lizzy": {
+      "tags": [
+        "hard rock",
+        "classic rock",
+        "rock",
+        "irish",
+        "heavy metal"
+      ]
+    },
+    "keane": {
+      "tags": [
+        "britpop",
+        "indie",
+        "british",
+        "alternative",
+        "rock"
+      ]
+    },
+    "macky gee": {
+      "tags": [
+        "drum and bass",
+        "jump up",
+        "electronic",
+        "dnb",
+        "drum n bass"
+      ]
+    },
+    "gym class heroes": {
+      "tags": [
+        "hip-hop",
+        "alternative",
+        "indie",
+        "rap",
+        "hip hop"
+      ]
+    },
+    "zz top": {
+      "tags": [
+        "blues rock",
+        "classic rock",
+        "hard rock",
+        "southern rock",
+        "rock"
+      ]
+    },
+    "natalie merchant": {
+      "tags": [
+        "female vocalists",
+        "folk",
+        "singer-songwriter",
+        "alternative",
+        "pop"
+      ]
+    },
+    "phantom planet": {
+      "tags": [
+        "indie",
+        "rock",
+        "indie rock",
+        "alternative",
+        "alternative rock"
+      ]
+    },
+    "endo": {
+      "tags": [
+        "nu metal",
+        "alternative rock",
+        "hard rock",
+        "rock",
+        "alternative metal"
+      ]
+    },
+    "postgirobygget": {
+      "tags": [
+        "norwegian",
+        "rock",
+        "norsk",
+        "pop rock",
+        "sommer"
+      ]
+    },
+    "the academy is...": {
+      "tags": [
+        "pop punk",
+        "indie",
+        "alternative",
+        "rock",
+        "emo"
+      ]
+    },
+    "sahara hotnights": {
+      "tags": [
+        "rock",
+        "swedish",
+        "female vocalists",
+        "indie rock",
+        "alternative"
+      ]
+    },
+    "madrugada": {
+      "tags": [
+        "alternative rock",
+        "rock",
+        "norwegian",
+        "alternative",
+        "indie rock"
+      ]
+    },
+    "teddy geiger": {
+      "tags": [
+        "acoustic",
+        "singer-songwriter",
+        "pop",
+        "rock",
+        "alternative"
+      ]
+    },
+    "kate bush": {
+      "tags": [
+        "female vocalists",
+        "singer-songwriter",
+        "pop",
+        "alternative",
+        "british"
+      ]
+    },
+    "envy": {
+      "tags": [
+        "screamo",
+        "post-rock",
+        "post-hardcore",
+        "hardcore",
+        "japanese"
+      ]
+    },
+    "deekline": {
+      "tags": [
+        "breakbeat",
+        "breaks",
+        "jungle",
+        "funky breaks",
+        "booty breaks"
+      ]
+    },
+    "digitalism": {
+      "tags": [
+        "electronic",
+        "electro",
+        "dance",
+        "german",
+        "electronica"
+      ]
+    },
+    "fatboy slim": {
+      "tags": [
+        "electronic",
+        "big beat",
+        "dance",
+        "house",
+        "electronica"
+      ]
+    },
+    "the proclaimers": {
+      "tags": [
+        "scottish",
+        "rock",
+        "folk",
+        "pop",
+        "folk rock"
+      ]
+    },
+    "konflict": {
+      "tags": [
+        "drum and bass",
+        "neurofunk",
+        "techstep",
+        "drum n bass",
+        "dnb"
+      ]
+    },
+    "radical face": {
+      "tags": [
+        "indie",
+        "indie pop",
+        "singer-songwriter",
+        "electronic",
+        "indietronica"
+      ]
+    },
+    "nadia ali": {
+      "tags": [
+        "vocal trance",
+        "trance",
+        "female vocalists",
+        "dance",
+        "electronic"
+      ]
+    },
+    "rosendo": {
+      "tags": [
+        "rock",
+        "rock urbano",
+        "spanish rock",
+        "hard rock",
+        "spanish"
+      ]
+    },
+    "children's music": {
+      "tags": []
+    },
+    "we are the ocean": {
+      "tags": [
+        "post-hardcore",
+        "screamo",
+        "british",
+        "emocore",
+        "emo"
+      ]
+    },
+    "serj tankian": {
+      "tags": [
+        "alternative metal",
+        "alternative rock",
+        "alternative",
+        "rock",
+        "metal"
+      ]
+    },
+    "porcupine tree": {
+      "tags": [
+        "progressive rock",
+        "progressive metal",
+        "psychedelic",
+        "progressive",
+        "rock"
+      ]
+    },
+    "yoko ono": {
+      "tags": [
+        "experimental",
+        "avant-garde",
+        "japanese",
+        "female vocalists",
+        "alternative"
+      ]
+    },
+    "the future sound of london": {
+      "tags": [
+        "ambient",
+        "electronic",
+        "idm",
+        "chillout",
+        "electronica"
+      ]
+    },
+    "annihilator": {
+      "tags": [
+        "thrash metal",
+        "speed metal",
+        "heavy metal",
+        "metal",
+        "thrash"
+      ]
+    },
+    "lamb of god": {
+      "tags": [
+        "groove metal",
+        "metalcore",
+        "thrash metal",
+        "metal",
+        "death metal"
+      ]
+    },
+    "obituary": {
+      "tags": [
+        "death metal",
+        "old school death metal",
+        "thrash metal",
+        "metal",
+        "american"
+      ]
+    },
+    "exhorder": {
+      "tags": [
+        "thrash metal",
+        "groove metal",
+        "speed metal",
+        "metal",
+        "american"
+      ]
+    },
+    "pestilence": {
+      "tags": [
+        "death metal",
+        "technical death metal",
+        "progressive death metal",
+        "old school death metal",
+        "thrash metal"
+      ]
+    },
+    "roadrunner united": {
+      "tags": [
+        "metal",
+        "metalcore",
+        "heavy metal",
+        "death metal",
+        "thrash metal"
+      ]
+    },
+    "biohazard": {
+      "tags": [
+        "hardcore",
+        "crossover",
+        "rapcore",
+        "nyhc",
+        "metal"
+      ]
+    },
+    "death": {
+      "tags": [
+        "death metal",
+        "technical death metal",
+        "progressive death metal",
+        "progressive metal",
+        "metal"
+      ]
+    },
+    "max 404": {
+      "tags": [
+        "techno",
+        "ambient",
+        "all",
+        "electronic",
+        "drjazzmrfunkmusic"
+      ]
+    },
+    "le tigre": {
+      "tags": [
+        "electronic",
+        "indie",
+        "riot grrrl",
+        "female vocalists",
+        "alternative"
+      ]
+    },
+    "life of agony": {
+      "tags": [
+        "alternative metal",
+        "metal",
+        "hardcore",
+        "hard rock",
+        "rock"
+      ]
+    },
+    "soulfly": {
+      "tags": [
+        "thrash metal",
+        "nu metal",
+        "metal",
+        "groove metal",
+        "metalcore"
+      ]
+    },
+    "peaches": {
+      "tags": [
+        "electroclash",
+        "electronic",
+        "female vocalists",
+        "electro",
+        "electronica"
+      ]
+    },
+    "hank shocklee": {
+      "tags": [
+        "funk",
+        "electronic",
+        "electronica",
+        "hip-hop",
+        "jungle"
+      ]
+    },
+    "crimson glory": {
+      "tags": [
+        "heavy metal",
+        "progressive metal",
+        "power metal",
+        "us power metal",
+        "metal"
+      ]
+    },
+    "down": {
+      "tags": [
+        "stoner metal",
+        "southern metal",
+        "stoner rock",
+        "heavy metal",
+        "metal"
+      ]
+    },
+    "machine head": {
+      "tags": [
+        "thrash metal",
+        "groove metal",
+        "metal",
+        "heavy metal",
+        "metalcore"
+      ]
+    },
+    "syt": {
+      "tags": [
+        "trance",
+        "ambient",
+        "psytrance",
+        "electronic",
+        "home collection"
+      ]
+    },
+    "deicide": {
+      "tags": [
+        "death metal",
+        "brutal death metal",
+        "american",
+        "metal",
+        "black metal"
+      ]
+    },
+    "hatebreed": {
+      "tags": [
+        "hardcore",
+        "metalcore",
+        "moshcore",
+        "metal",
+        "death metal"
+      ]
+    },
+    "the apples in stereo": {
+      "tags": [
+        "indie pop",
+        "indie",
+        "lo-fi",
+        "indie rock",
+        "elephant 6"
+      ]
+    },
+    "russ gabriel": {
+      "tags": [
+        "techno",
+        "electronic",
+        "tech house",
+        "german",
+        "detroit"
+      ]
+    },
+    "carnivore": {
+      "tags": [
+        "thrash metal",
+        "crossover",
+        "speed metal",
+        "hardcore",
+        "crossover thrash"
+      ]
+    },
+    "sepultura": {
+      "tags": [
+        "thrash metal",
+        "death metal",
+        "metal",
+        "brazilian",
+        "groove metal"
+      ]
+    },
+    "dj spooky": {
+      "tags": [
+        "trip-hop",
+        "illbient",
+        "electronic",
+        "experimental",
+        "hip-hop"
+      ]
+    },
+    "yo3": {
+      "tags": [
+        "ambient",
+        "electronic"
+      ]
+    },
+    "the polyphonic spree": {
+      "tags": [
+        "indie",
+        "indie pop",
+        "alternative",
+        "pop",
+        "happy"
+      ]
+    },
+    "trivium": {
+      "tags": [
+        "metalcore",
+        "thrash metal",
+        "metal",
+        "heavy metal",
+        "hardcore"
+      ]
+    },
+    "alien mutation vs. indigo egg": {
+      "tags": [
+        "ambient",
+        "psychedelic",
+        "chillout",
+        "electronic",
+        "psychill"
+      ]
+    },
+    "king diamond": {
+      "tags": [
+        "heavy metal",
+        "progressive metal",
+        "horror metal",
+        "metal",
+        "black metal"
+      ]
+    },
+    "mercyful fate": {
+      "tags": [
+        "heavy metal",
+        "black metal",
+        "metal",
+        "danish",
+        "thrash metal"
+      ]
+    },
+    "jupiterhead": {
+      "tags": [
+        "psytrance",
+        "ambient",
+        "electronic",
+        "trance",
+        "goa"
+      ]
+    },
+    "centuras": {
+      "tags": [
+        "electronic",
+        "ambient",
+        "techno"
+      ]
+    },
+    "opeth": {
+      "tags": [
+        "progressive metal",
+        "progressive death metal",
+        "death metal",
+        "melodic death metal",
+        "metal"
+      ]
+    },
+    "slash": {
+      "tags": [
+        "hard rock",
+        "rock",
+        "guitar",
+        "god",
+        "classic rock"
+      ]
+    },
+    "fear factory": {
+      "tags": [
+        "industrial metal",
+        "death metal",
+        "metal",
+        "industrial",
+        "thrash metal"
+      ]
+    },
+    "david caron": {
+      "tags": [
+        "electronic",
+        "ambient"
+      ]
+    },
+    "airbourne": {
+      "tags": [
+        "hard rock",
+        "rock",
+        "australian",
+        "rock n roll",
+        "classic rock"
+      ]
+    },
+    "heaven & hell": {
+      "tags": [
+        "heavy metal",
+        "doom metal",
+        "hard rock",
+        "metal",
+        "black sabbath"
+      ]
+    },
+    "killswitch engage": {
+      "tags": [
+        "metalcore",
+        "metal",
+        "melodic death metal",
+        "hardcore",
+        "melodic metalcore"
+      ]
+    },
+    "type o negative": {
+      "tags": [
+        "gothic metal",
+        "doom metal",
+        "metal",
+        "gothic rock",
+        "gothic"
+      ]
+    },
+    "rowwen hèze": {
+      "tags": [
+        "dutch",
+        "folk",
+        "limburg",
+        "nederlandstalig",
+        "the netherlands"
+      ]
+    },
+    "incontext": {
+      "tags": [
+        "drum and bass",
+        "liquid funk",
+        "electronic",
+        "ambient",
+        "all"
+      ]
+    },
+    "the square": {
+      "tags": [
+        "fusion",
+        "jazz",
+        "jazz fusion",
+        "japanese",
+        "drum and bass"
+      ]
+    },
+    "high contrast": {
+      "tags": [
+        "drum and bass",
+        "liquid funk",
+        "electronic",
+        "drum n bass",
+        "dnb"
+      ]
+    },
+    "yarkouy": {
+      "tags": [
+        "hardtek",
+        "drum and bass",
+        "jungle",
+        "neurofunk",
+        "idm"
+      ]
+    },
+    "dodge & fuski": {
+      "tags": [
+        "dubstep",
+        "drum and bass",
+        "electronic",
+        "neurofunk",
+        "2step"
+      ]
+    },
+    "groove armada": {
+      "tags": [
+        "electronic",
+        "chillout",
+        "house",
+        "dance",
+        "electronica"
+      ]
+    },
+    "rusko": {
+      "tags": [
+        "dubstep",
+        "electronic",
+        "grime",
+        "massive dubstep",
+        "dubstep-grime"
+      ]
+    },
+    "wickaman": {
+      "tags": [
+        "drum and bass",
+        "all",
+        "liquid funk"
+      ]
+    },
+    "death cab for cutie": {
+      "tags": [
+        "indie",
+        "indie rock",
+        "alternative",
+        "rock",
+        "emo"
+      ]
+    },
+    "keaton": {
+      "tags": [
+        "drum and bass",
+        "darkside",
+        "grunge",
+        "emo",
+        "emocore"
+      ]
+    },
+    "steve aoki & sidney samson": {
+      "tags": [
+        "dance",
+        "electronic",
+        "electro",
+        "dubstep",
+        "progressive house"
+      ]
+    },
+    "ray charles": {
+      "tags": [
+        "jazz",
+        "soul",
+        "blues",
+        "rhythm and blues",
+        "piano"
+      ]
+    },
+    "the outside agency": {
+      "tags": [
+        "hardcore",
+        "industrial hardcore",
+        "darkcore",
+        "gabber",
+        "industrial"
+      ]
+    },
+    "m'black": {
+      "tags": [
+        "dubstep",
+        "electronic",
+        "downtempo",
+        "electronica",
+        "pop"
+      ]
+    },
+    "clay": {
+      "tags": [
+        "metalcore",
+        "metal",
+        "pop",
+        "alternative metal",
+        "nu metal"
+      ]
+    },
+    "black sabbath": {
+      "tags": [
+        "heavy metal",
+        "hard rock",
+        "classic rock",
+        "metal",
+        "rock"
+      ]
+    },
+    "nicky romero": {
+      "tags": [
+        "house",
+        "electronic",
+        "electro house",
+        "minimal techno",
+        "minimal"
+      ]
+    },
+    "rednek": {
+      "tags": [
+        "dubstep",
+        "electronic",
+        "massive dubstep",
+        "hip-hop",
+        "all"
+      ]
+    },
+    "zedd": {
+      "tags": [
+        "electro house",
+        "electronic",
+        "house",
+        "electro",
+        "dubstep"
+      ]
+    },
+    "chmod777": {
+      "tags": [
+        "japanese",
+        "punk",
+        "japan"
+      ]
+    },
+    "crystal clear & netsky": {
+      "tags": [
+        "drum and bass",
+        "electronic",
+        "liquid funk",
+        "drum n bass",
+        "trance"
+      ]
+    },
+    "jean grae": {
+      "tags": [
+        "hip-hop",
+        "underground hip-hop",
+        "rap",
+        "female emcees",
+        "hip hop"
+      ]
+    },
+    "kubus": {
+      "tags": [
+        "hip-hop",
+        "nederhop",
+        "dutch",
+        "electronic",
+        "netherlands"
+      ]
+    },
+    "boef en de gelogeerde aap": {
+      "tags": [
+        "nederhop",
+        "dubstep",
+        "rap",
+        "hip-hop",
+        "dubhop"
+      ]
+    },
+    "young ax": {
+      "tags": [
+        "drum and bass",
+        "liquid funk",
+        "electronic",
+        "drum n bass",
+        "german"
+      ]
+    },
+    "crypton": {
+      "tags": [
+        "hardcore",
+        "drum and bass",
+        "gabber",
+        "uptempo",
+        "neurofunk"
+      ]
+    },
+    "krumble": {
+      "tags": [
+        "breakcore",
+        "raggacore",
+        "jungle",
+        "idm",
+        "electronic"
+      ]
+    },
+    "bay b kane": {
+      "tags": [
+        "jungle",
+        "electronic",
+        "drum and bass",
+        "old school hardcore",
+        "british"
+      ]
+    },
+    "duck sauce": {
+      "tags": [
+        "house",
+        "electronic",
+        "disco house",
+        "funky",
+        "funky house"
+      ]
+    },
+    "d-jastic": {
+      "tags": []
+    },
+    "elysian quartet": {
+      "tags": [
+        "dubstep",
+        "sxsw 2009"
+      ]
+    },
+    "génia": {
+      "tags": []
+    },
+    "the elysian quartet": {
+      "tags": [
+        "dubstep",
+        "sxsw 2009"
+      ]
+    },
+    "pap en pudding": {
+      "tags": []
+    },
+    "the panacea": {
+      "tags": [
+        "drum and bass",
+        "darkstep",
+        "breakcore",
+        "darkside",
+        "dnb"
+      ]
+    },
+    "frans duijts": {
+      "tags": [
+        "nederlandstalig",
+        "dutch",
+        "nederlands",
+        "easy listening",
+        "schlager"
+      ]
+    },
+    "telekinesis": {
+      "tags": [
+        "indie",
+        "indie rock",
+        "indie pop",
+        "pop",
+        "drum and bass"
+      ]
+    },
+    "fourward": {
+      "tags": [
+        "drum and bass",
+        "neurofunk",
+        "dnb",
+        "austrian",
+        "liquid funk"
+      ]
+    },
+    "redco": {
+      "tags": [
+        "drum and bass",
+        "neurofunk",
+        "drum'n'bass",
+        "drum n bass",
+        "dnb"
+      ]
+    },
+    "octo pi": {
+      "tags": [
+        "drum and bass",
+        "neurofunk",
+        "drum n bass",
+        "dnb"
+      ]
+    },
+    "fischerspooner": {
+      "tags": [
+        "electronic",
+        "electroclash",
+        "synthpop",
+        "electro",
+        "electronica"
+      ]
+    },
+    "toyface": {
+      "tags": [
+        "bristol",
+        "female vocalists",
+        "lz musical to do list",
+        "british"
+      ]
+    },
+    "oren lavie": {
+      "tags": [
+        "indie",
+        "acoustic",
+        "folk",
+        "alternative",
+        "singer-songwriter"
+      ]
+    },
+    "black noise": {
+      "tags": [
+        "fidget house",
+        "electro",
+        "house",
+        "noise",
+        "techno"
+      ]
+    },
+    "don diablo": {
+      "tags": [
+        "house",
+        "electronic",
+        "dance",
+        "electro",
+        "trance"
+      ]
+    },
+    "pete philly & perquisite": {
+      "tags": [
+        "hip-hop",
+        "jazz",
+        "dutch",
+        "hip hop",
+        "rap"
+      ]
+    },
+    "don diablo feat. bizzey": {
+      "tags": []
+    },
+    "team åge": {
+      "tags": []
+    },
+    "crissy criss": {
+      "tags": [
+        "dubstep",
+        "drum and bass",
+        "dnb",
+        "electronic",
+        "drum n bass"
+      ]
+    },
+    "ajapai": {
+      "tags": [
+        "dubstep",
+        "filthstep",
+        "electronic",
+        "japanese",
+        "all"
+      ]
+    },
+    "dodge": {
+      "tags": [
+        "nu metal",
+        "alternative metal",
+        "hard rock",
+        "metalcore",
+        "swedish"
+      ]
+    },
+    "martyparty": {
+      "tags": [
+        "dubstep",
+        "glitch",
+        "electronic",
+        "hip-hop",
+        "all"
+      ]
+    },
+    "dubstep mao": {
+      "tags": [
+        "instrumental",
+        "dub",
+        "all"
+      ]
+    },
+    "heideroosjes": {
+      "tags": [
+        "punk",
+        "punk rock",
+        "dutch",
+        "rock",
+        "nederlandstalig"
+      ]
+    },
+    "deus": {
+      "tags": [
+        "alternative",
+        "alternative rock",
+        "rock",
+        "belgian",
+        "indie"
+      ]
+    },
+    "artemisia": {
+      "tags": [
+        "all",
+        "doom metal",
+        "drum and bass",
+        "french",
+        "gothic metal"
+      ]
+    },
+    "de jeugd van tegenwoordig": {
+      "tags": [
+        "hip-hop",
+        "dutch",
+        "nederhop",
+        "rap",
+        "hip hop"
+      ]
+    },
+    "audio bullys": {
+      "tags": [
+        "electronic",
+        "house",
+        "hip-hop",
+        "dance",
+        "electronica"
+      ]
+    },
+    "zebrahead": {
+      "tags": [
+        "punk rock",
+        "pop punk",
+        "rapcore",
+        "punk",
+        "rock"
+      ]
+    },
+    "jay-z and linkin park": {
+      "tags": [
+        "hip-hop",
+        "rap",
+        "rock",
+        "alternative",
+        "hip hop"
+      ]
+    },
+    "dub fx, cade, pete philly & mr. woodnote": {
+      "tags": [
+        "electronica",
+        "hip-hop",
+        "beatbox",
+        "drum and bass"
+      ]
+    },
+    "don diablo & example": {
+      "tags": [
+        "house",
+        "techno",
+        "bassline",
+        "drum and bass",
+        "fidget"
+      ]
+    },
+    "arthur argent": {
+      "tags": [
+        "electronic",
+        "house",
+        "electro",
+        "totec radio",
+        "american"
+      ]
+    },
+    "felix da housecat": {
+      "tags": [
+        "house",
+        "electronic",
+        "electroclash",
+        "electro",
+        "electronica"
+      ]
+    },
+    "west philips": {
+      "tags": [
+        "electronic",
+        "funk",
+        "electro",
+        "library",
+        "totec radio"
+      ]
+    },
+    "sugababes": {
+      "tags": [
+        "pop",
+        "female vocalists",
+        "british",
+        "dance",
+        "rnb"
+      ]
+    },
+    "dj shadow": {
+      "tags": [
+        "trip-hop",
+        "electronic",
+        "hip-hop",
+        "turntablism",
+        "electronica"
+      ]
+    },
+    "human resource": {
+      "tags": [
+        "rave",
+        "hardcore",
+        "techno",
+        "electronic",
+        "gabber"
+      ]
+    },
+    "tiga": {
+      "tags": [
+        "electronic",
+        "electroclash",
+        "electro",
+        "house",
+        "dance"
+      ]
+    },
+    "ladytron": {
+      "tags": [
+        "electronic",
+        "electroclash",
+        "synthpop",
+        "electropop",
+        "electronica"
+      ]
+    },
+    "lords of acid": {
+      "tags": [
+        "industrial",
+        "acid house",
+        "electronic",
+        "techno",
+        "electronica"
+      ]
+    },
+    "playgroup": {
+      "tags": [
+        "house",
+        "electronic",
+        "electro",
+        "dance",
+        "electroclash"
+      ]
+    },
+    "hawthorne heights": {
+      "tags": [
+        "emo",
+        "screamo",
+        "alternative",
+        "rock",
+        "post-hardcore"
+      ]
+    },
+    "avicii": {
+      "tags": [
+        "house",
+        "electronic",
+        "dance",
+        "progressive house",
+        "electro house"
+      ]
+    },
+    "ida engberg": {
+      "tags": [
+        "house",
+        "electronic",
+        "minimal",
+        "techno",
+        "electro"
+      ]
+    },
+    "machine code": {
+      "tags": [
+        "drum and bass",
+        "darkstep",
+        "dubstep",
+        "technoid",
+        "jungle"
+      ]
+    },
+    "jace everett": {
+      "tags": [
+        "country",
+        "folk",
+        "modern country",
+        "true blood",
+        "americana"
+      ]
+    },
+    "gotye": {
+      "tags": [
+        "indie",
+        "electronic",
+        "alternative",
+        "australian",
+        "aussie"
+      ]
+    },
+    "cornershop": {
+      "tags": [
+        "indie",
+        "britpop",
+        "alternative",
+        "british",
+        "rock"
+      ]
+    },
+    "quintino": {
+      "tags": [
+        "house",
+        "dance",
+        "electro house",
+        "electronic",
+        "dutch"
+      ]
+    },
+    "the police": {
+      "tags": [
+        "rock",
+        "new wave",
+        "classic rock",
+        "pop",
+        "british"
+      ]
+    },
+    "gavin degraw": {
+      "tags": [
+        "singer-songwriter",
+        "rock",
+        "pop",
+        "alternative",
+        "acoustic rock"
+      ]
+    },
+    "johan skugge & jukka rintamäki": {
+      "tags": [
+        "industrial",
+        "soundtrack",
+        "video game music",
+        "electronic",
+        "electro"
+      ]
+    },
+    "hybris": {
+      "tags": [
+        "neurofunk",
+        "drum and bass",
+        "halftime",
+        "idm",
+        "breaks"
+      ]
+    },
+    "subterra": {
+      "tags": [
+        "drum and bass",
+        "progressive rock",
+        "dnb",
+        "progressive metal",
+        "rock chileno"
+      ]
+    },
+    "icicle": {
+      "tags": [
+        "drum and bass",
+        "liquid funk",
+        "dubstep",
+        "electronic",
+        "dnb"
+      ]
+    },
+    "engage": {
+      "tags": [
+        "neurofunk",
+        "drum and bass",
+        "russian",
+        "drum n bass",
+        "drum & bass"
+      ]
+    },
+    "alix perez": {
+      "tags": [
+        "drum and bass",
+        "liquid funk",
+        "soulful drum and bass",
+        "dnb",
+        "drum n bass"
+      ]
+    },
+    "stray": {
+      "tags": [
+        "ebm",
+        "futurepop",
+        "progressive rock",
+        "industrial",
+        "electronic"
+      ]
+    },
+    "spinor": {
+      "tags": [
+        "neurofunk",
+        "drum and bass",
+        "electronic",
+        "drum n bass",
+        "drum'n'bass"
+      ]
+    },
+    "mindscape": {
+      "tags": [
+        "drum and bass",
+        "neurofunk",
+        "electronic",
+        "pop metal",
+        "modern metal"
+      ]
+    },
+    "spinvis": {
+      "tags": [
+        "singer-songwriter",
+        "dutch",
+        "alternative",
+        "indie",
+        "nederlandstalig"
+      ]
+    },
+    "trentemøller": {
+      "tags": [
+        "electronic",
+        "minimal",
+        "techno",
+        "danish",
+        "electronica"
+      ]
+    },
+    "belle and sebastian": {
+      "tags": [
+        "indie",
+        "indie pop",
+        "alternative",
+        "twee",
+        "indie rock"
+      ]
+    },
+    "the magnetic fields": {
+      "tags": [
+        "indie pop",
+        "indie",
+        "lo-fi",
+        "alternative",
+        "indie rock"
+      ]
+    },
+    "neutral milk hotel": {
+      "tags": [
+        "folk",
+        "indie",
+        "lo-fi",
+        "indie rock",
+        "elephant 6"
+      ]
+    },
+    "guided by voices": {
+      "tags": [
+        "lo-fi",
+        "indie rock",
+        "indie",
+        "alternative",
+        "rock"
+      ]
+    },
+    "the trashmen": {
+      "tags": [
+        "surf rock",
+        "garage rock",
+        "surf",
+        "rock",
+        "rock and roll"
+      ]
+    },
+    "di-rect": {
+      "tags": [
+        "rock",
+        "pop rock",
+        "dutch",
+        "pop",
+        "dutch bands"
+      ]
+    },
+    "kasper bjørke": {
+      "tags": [
+        "electronic",
+        "danish",
+        "electroclash",
+        "electro",
+        "electronica"
+      ]
+    },
+    "efterklang": {
+      "tags": [
+        "post-rock",
+        "electronic",
+        "ambient",
+        "danish",
+        "electronica"
+      ]
+    },
+    "unkle": {
+      "tags": [
+        "trip-hop",
+        "electronic",
+        "downtempo",
+        "alternative",
+        "electronica"
+      ]
+    },
+    "mew": {
+      "tags": [
+        "indie",
+        "indie rock",
+        "alternative",
+        "danish",
+        "rock"
+      ]
+    },
+    "the raveonettes": {
+      "tags": [
+        "indie rock",
+        "indie",
+        "danish",
+        "alternative",
+        "shoegaze"
+      ]
+    },
+    "chimes & bells": {
+      "tags": [
+        "danish",
+        "indie",
+        "experimental",
+        "shoegaze",
+        "denmark is the new sweden"
+      ]
+    },
+    "lars and the hands of light": {
+      "tags": [
+        "indie",
+        "indie pop",
+        "danish",
+        "indie rock",
+        "rock"
+      ]
+    },
+    "the dø": {
+      "tags": [
+        "indie",
+        "female vocalists",
+        "folk",
+        "french",
+        "indie pop"
+      ]
+    },
+    "sleep party people": {
+      "tags": [
+        "experimental",
+        "ambient",
+        "dream pop",
+        "electronic",
+        "lo-fi"
+      ]
+    },
+    "visti & meyland": {
+      "tags": [
+        "house",
+        "lounge",
+        "electronic",
+        "funky",
+        "experimental"
+      ]
+    },
+    "davip": {
+      "tags": [
+        "drum and bass",
+        "breakbeat",
+        "neurofunk",
+        "russian",
+        "electronic"
+      ]
+    },
+    "kidz in space": {
+      "tags": [
+        "hip-hop",
+        "new zealand",
+        "electro",
+        "all",
+        "hip hop"
+      ]
+    },
+    "audiophile 021": {
+      "tags": []
+    },
+    "feed me": {
+      "tags": [
+        "complextro",
+        "electro house",
+        "dubstep",
+        "electronic",
+        "electro"
+      ]
+    },
+    "urban assault": {
+      "tags": [
+        "drum and bass",
+        "dubstep",
+        "punk",
+        "hardcore",
+        "drumstep"
+      ]
+    },
+    "the toxic avenger": {
+      "tags": [
+        "electronic",
+        "electro",
+        "french",
+        "new rave",
+        "french electro"
+      ]
+    },
+    "zomboy": {
+      "tags": [
+        "dubstep",
+        "electronic",
+        "filthstep",
+        "electro",
+        "bass"
+      ]
+    },
+    "david lynch": {
+      "tags": [
+        "experimental",
+        "dark ambient",
+        "avant-garde",
+        "ambient",
+        "soundtrack"
+      ]
+    },
+    "nit grit": {
+      "tags": [
+        "dubstep",
+        "grime",
+        "electronic",
+        "bass",
+        "experimental"
+      ]
+    },
+    "matta": {
+      "tags": [
+        "dubstep",
+        "glitch",
+        "electronic",
+        "dubtronic",
+        "ad noiseam"
+      ]
+    },
+    "rebecca & fiona": {
+      "tags": [
+        "swedish",
+        "electronic",
+        "electropop",
+        "house",
+        "electronica"
+      ]
+    },
+    "laura jansen": {
+      "tags": [
+        "singer-songwriter",
+        "female vocalists",
+        "indie",
+        "dutch",
+        "piano"
+      ]
+    },
+    "rising star": {
+      "tags": [
+        "trance",
+        "electronic",
+        "dance",
+        "hard rock",
+        "dutch"
+      ]
+    },
+    "2methylbulbe1ol": {
+      "tags": [
+        "dubstep",
+        "idm",
+        "electronic",
+        "electronica",
+        "ambient"
+      ]
+    },
+    "arure": {
+      "tags": [
+        "trip-hop",
+        "downtempo",
+        "dubstep",
+        "le citron vert",
+        "electronic"
+      ]
+    },
+    "dj fate": {
+      "tags": []
+    },
+    "hectix": {
+      "tags": [
+        "drum and bass",
+        "russian",
+        "neurofunk",
+        "dnb",
+        "drum'n'bass"
+      ]
+    },
+    "cutline": {
+      "tags": [
+        "dubstep",
+        "drum and bass",
+        "electronic",
+        "electro",
+        "brostep"
+      ]
+    },
+    "shufunk": {
+      "tags": [
+        "drum and bass",
+        "jump up",
+        "dnb",
+        "uk",
+        "dubstep"
+      ]
+    },
+    "stunna": {
+      "tags": [
+        "drum and bass",
+        "liquid funk",
+        "dnb",
+        "atmospheric drum and bass",
+        "electronic"
+      ]
+    },
+    "brockie": {
+      "tags": [
+        "jungle",
+        "drum and bass",
+        "all",
+        "drum & bass"
+      ]
+    },
+    "ill.skillz": {
+      "tags": [
+        "drum and bass",
+        "electronic",
+        "breakbeat",
+        "drum n bass",
+        "dnb"
+      ]
+    },
+    "danoo": {
+      "tags": [
+        "drum and bass",
+        "liquid funk",
+        "electronic",
+        "darkstep",
+        "drum n bass"
+      ]
+    },
+    "devize": {
+      "tags": [
+        "visual kei",
+        "rock",
+        "japanese",
+        "rnb"
+      ]
+    },
+    "submerged": {
+      "tags": [
+        "drum and bass",
+        "breakcore",
+        "experimental",
+        "neurofunk",
+        "dub"
+      ]
+    },
+    "smorgas (japan)": {
+      "tags": []
+    },
+    "grafix": {
+      "tags": [
+        "drum and bass",
+        "liquid funk",
+        "electronic",
+        "dnb",
+        "jungle"
+      ]
+    },
+    "seibel": {
+      "tags": [
+        "drum and bass",
+        "german",
+        "liquid funk",
+        "atmospheric"
+      ]
+    },
+    "tiësto": {
+      "tags": [
+        "trance",
+        "electronic",
+        "dance",
+        "techno",
+        "electronica"
+      ]
+    },
+    "adam k": {
+      "tags": [
+        "house",
+        "electronic",
+        "techno",
+        "progressive trance",
+        "progressive house"
+      ]
+    },
+    "orjan nilsen": {
+      "tags": [
+        "trance",
+        "progressive trance",
+        "melodic trance",
+        "uplifting trance",
+        "tech trance"
+      ]
+    },
+    "triple a": {
+      "tags": [
+        "trance",
+        "vocal trance",
+        "progressive trance",
+        "electronic",
+        "armin van buuren"
+      ]
+    },
+    "myon": {
+      "tags": [
+        "trance",
+        "progressive trance",
+        "melodic metal",
+        "melodic trance",
+        "power metal"
+      ]
+    },
+    "tiësto featuring christian burns": {
+      "tags": []
+    },
+    "allure feat. christian burns": {
+      "tags": [
+        "trance",
+        "netherlands",
+        "vocal trance"
+      ]
+    },
+    "baracoa": {
+      "tags": [
+        "trance",
+        "minimal",
+        "progressive trance",
+        "electronic",
+        "club"
+      ]
+    },
+    "dominic plaza": {
+      "tags": [
+        "progressive trance",
+        "trance",
+        "progressive house",
+        "electronic",
+        "dominic plaza"
+      ]
+    },
+    "gabriel & dresden": {
+      "tags": [
+        "trance",
+        "progressive trance",
+        "electronic",
+        "progressive house",
+        "house"
+      ]
+    },
+    "young parisians": {
+      "tags": [
+        "trance",
+        "electronic",
+        "uplifting trance",
+        "vocal trance",
+        "progressive trance"
+      ]
+    },
+    "jaytech": {
+      "tags": [
+        "progressive house",
+        "trance",
+        "progressive trance",
+        "house",
+        "progressive"
+      ]
+    },
+    "basic perspective": {
+      "tags": [
+        "trance",
+        "progressive trance",
+        "electronic",
+        "american",
+        "beautiful trance"
+      ]
+    },
+    "tiësto featuring nicola hitchcock": {
+      "tags": []
+    }
+  },
+  "albums": {}
+}
